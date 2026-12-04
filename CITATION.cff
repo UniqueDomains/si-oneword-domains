@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it using the metadata below."
+title: "One-word .si domains"
+type: dataset
+authors:
+  - name: "Unique.domains"
+version: "2026-12-04"
+date-released: "2026-12-04"
+url: "https://unique.domains/tld/si"
+repository-code: "https://github.com/UniqueDomains/si-oneword-domains"
+license: CC-BY-4.0
+abstract: "Daily-updated public extract of available and resale .si one-word domains from Unique.domains."
