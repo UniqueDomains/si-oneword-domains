@@ -1,18 +1,26 @@
-# Available .SI One-Word Domains
+# 11,552 Available One-Word .si Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=top_home).
+11,552 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 334 .si sales in the last 12 months, median $4,000, 199 of them in October 2026.
 
-1,000 real .si one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [15,433 names on .si](https://unique.domains/tld/si); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 11,552 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
 
-10,046 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 334 .si sales in the last 12 months, median $4,000, 199 of them in October 2026.
+**How many one-word .si domains are still available?**
 
-Live page: [unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=top_tld_page)
+11,552 of the 17,220 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .si domain cost?**
+
+GoDaddy is the cheapest first year today at $10.79, and renews at $21.99.
+
+**What do .si domains sell for?**
+
+334 .si sales in the last 12 months, median $4,000.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [si.csv](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv), 1,000 rows
 - [si.json](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/si-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain           | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| ---------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| delicates.si     | available | $24.99         | $24.99        | high           | low    | 9      |
-| divinize.si      | available | $24.99         | $24.99        | high           | low    | 8      |
-| harder.si        | resell    | —              | —             | high           | low    | 6      |
-| aev.si           | resell    | —              | —             | high           | low    | 3      |
-| appointees.si    | available | $24.99         | $24.99        | medium         | low    | 10     |
-| enzymosome.si    | available | $24.99         | $24.99        | high           | low    | 10     |
-| forthcome.si     | available | $24.99         | $24.99        | high           | low    | 9      |
-| explant.si       | resell    | —              | —             | high           | low    | 7      |
-| lifecasting.si   | available | $10.79         | $21.99        | high           | low    | 11     |
-| cream.si         | resell    | —              | —             | high           | medium | 5      |
-| newsmaking.si    | available | $11.17         | $11.17        | high           | low    | 10     |
-| paddleboat.si    | resell    | —              | —             | high           | low    | 10     |
-| untrusting.si    | available | $12.88         | $15.48        | high           | low    | 10     |
-| belllike.si      | available | $12.88         | $15.48        | high           | low    | 8      |
-| investigation.si | resell    | —              | —             | high           | low    | 13     |
-| standgall.si     | available | $24.99         | $24.99        | high           | low    | 9      |
-| hdsl.si          | available | $11.26         | $11.26        | high           | low    | 4      |
-| halava.si        | available | $12.88         | $15.48        | high           | low    | 6      |
-| alopecic.si      | available | $24.99         | $24.99        | medium         | low    | 8      |
-| monospace.si     | resell    | —              | —             | high           | medium | 9      |
+| domain          | status    | purchase_price | renewal_price | demand | length |
+| --------------- | --------- | -------------- | ------------- | ------ | ------ |
+| abjudged.si     | available | $24.99         | $24.99        | low    | 8      |
+| absolutely.si   | resell    | —              | —             | low    | 10     |
+| abundary.si     | available | $11.26         | $11.26        | low    | 8      |
+| acaridae.si     | available | $24.99         | $24.99        | low    | 8      |
+| accourt.si      | available | $11.21         | $11.21        | low    | 7      |
+| aching.si       | available | $24.99         | $24.99        | low    | 6      |
+| acquiescence.si | available | $24.99         | $24.99        | low    | 12     |
+| actionfest.si   | available | $12.88         | $15.48        | low    | 10     |
+| adequateness.si | available | $12.88         | $15.48        | low    | 12     |
+| adviseable.si   | available | $12.88         | $15.48        | low    | 10     |
+| aerotherapy.si  | available | $12.88         | $15.48        | low    | 11     |
+| aesthesia.si    | available | $24.99         | $24.99        | low    | 9      |
+| aev.si          | resell    | —              | —             | low    | 3      |
+| affixedness.si  | available | $24.99         | $24.99        | low    | 11     |
+| aguti.si        | available | $24.99         | $24.99        | low    | 5      |
+| airbath.si      | available | $24.99         | $24.99        | low    | 7      |
+| airbrasive.si   | available | $12.88         | $15.48        | low    | 10     |
+| aircraftman.si  | available | $11.18         | $11.18        | low    | 11     |
+| airview.si      | resell    | —              | —             | low    | 7      |
+| alamethicin.si  | available | $12.88         | $15.48        | low    | 11     |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 12,682 names in the live list today.
+- The files hold 1,000 rows of the 15,906 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
