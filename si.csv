@@ -1,12 +1,15 @@
 id,domain,status,purchase_price,renewal_price,attractiveness,demand,length,registrar,created_at,expires_at
 16ac7c7f-9cca-4db4-be2a-ec8702e3f1a7,delicates.si,available,24.99,24.99,high,low,9,namesilo,,
+056585e0-2724-47b0-abe9-c9636d071f25,brigader.si,available,24.99,24.99,high,low,8,namesilo,,
 f0024b4c-6351-4740-aaad-a2083ffa765d,mural.si,resell,,,high,medium,5,HOSTING CONCEPTS B.V.,11/02/2025 00:00,11/02/2027 00:00
 0773fffa-69c4-493b-a6ec-9011d2e9dc60,divinize.si,available,24.99,24.99,high,low,8,namesilo,,
 9b7c100e-a868-4dd2-a337-7c5bd65109b6,harder.si,resell,,,high,low,6,Atom.com Domains LLC,29/09/2026 00:00,29/09/2027 00:00
+64845a16-89f3-4dc4-a32f-8503fbec3b34,riverscape.si,available,12.88,15.48,high,low,10,namecheap,,
 10635404-0f01-48dc-8d58-95123b5159a6,aev.si,resell,,,high,low,3,Dynadot Inc,04/05/2026 00:00,04/05/2027 00:00
 796c448e-e0eb-40d3-a517-527acc81e2ec,appointees.si,available,24.99,24.99,medium,low,10,namesilo,,
 45fdfc62-731b-48e1-bf28-2f1c74b84c47,enzymosome.si,available,24.99,24.99,high,low,10,namesilo,,
 a7f64a91-e795-4c40-849f-6a1df9618f0f,forthcome.si,available,24.99,24.99,high,low,9,namesilo,,
+da833e46-cd94-4460-80f8-940463b4af4c,cipollini.si,available,12.88,15.48,high,low,9,namecheap,,
 299d4d75-09b0-4390-92c4-ef232a07dc5f,explant.si,resell,,,high,low,7,Dynadot Inc,18/10/2026 00:00,18/10/2027 00:00
 c0bb456a-7894-4add-8c55-8faa90c90ff4,lifecasting.si,available,10.79,21.99,high,low,11,godaddy,,
 153c6147-d480-45f2-9580-816bbb9cd749,cream.si,resell,,,high,medium,5,AOI d.o.o.,28/06/2024 00:00,28/06/2028 00:00
@@ -14,21 +17,31 @@ c0bb456a-7894-4add-8c55-8faa90c90ff4,lifecasting.si,available,10.79,21.99,high,l
 4f81f4c1-dd03-4b99-b9b8-3788fd0acb28,newsmaking.si,available,11.17,11.17,high,low,10,dynadot,,
 3342a309-4553-4192-9c74-fccd6c74a3f7,paddleboat.si,resell,,,high,low,10,Dynadot Inc,26/10/2026 00:00,26/10/2027 00:00
 fcf6079c-3621-4bfa-b847-ae8c120bb322,untrusting.si,available,12.88,15.48,high,low,10,namecheap,,
+e66d0c18-04e2-416e-a77b-080a03b8fa6a,provable.si,resell,,,high,medium,8,Dynadot Inc,07/06/2026 00:00,07/06/2027 00:00
 faea78c3-c8e3-4136-ad3f-775871427016,belllike.si,available,12.88,15.48,high,low,8,namecheap,,
 9e58d616-fe45-4d0f-92df-88329a1acc69,investigation.si,resell,,,high,low,13,INWX GmbH,21/11/2024 00:00,21/11/2027 00:00
 4fec1cd9-e875-4681-8d9a-6954c081c0bc,standgall.si,available,24.99,24.99,high,low,9,namesilo,,
 edd6183f-aeb4-4e56-9852-f4f4c64ef264,varispeed.si,available,24.99,24.99,high,low,9,namesilo,,
+4141c2ad-ceed-4790-91ed-9816d53948bb,harangue.si,available,24.99,24.99,high,low,8,namesilo,,
 42c164d7-4c32-4093-a86b-1fd08692ebd6,hdsl.si,available,11.26,11.26,high,low,4,dynadot,,
 4918bde2-e29f-4fb5-a40d-522c967f4501,definability.si,available,12.88,15.48,high,low,12,namecheap,,
 fd4d1c4c-bd74-45e8-bb4d-d2b74470d4e2,highpass.si,resell,,,high,low,9,"Spaceship, Inc.",06/10/2026 00:00,06/10/2027 00:00
+cfb3627f-fcc2-4f10-9f27-5f2b06dd0748,envoi.si,resell,,,high,low,5,HOSTING CONCEPTS B.V.,04/10/2026 00:00,04/10/2027 00:00
 c795c0b6-f7a8-4fbd-bcaa-42c741bd0245,halava.si,available,12.88,15.48,high,low,6,namecheap,,
+e66d9c87-e490-471f-b88e-0f18f2f2b395,thermopane.si,available,11.16,11.16,high,low,10,dynadot,,
+d62c3d1c-5d35-4e93-83b2-394436cc596c,batard.si,available,24.99,24.99,high,low,6,namesilo,,
+09f201cc-4eee-4c1d-b98e-fa396df0ac2c,upclock.si,available,24.99,24.99,high,low,7,namesilo,,
 2398d02c-ff9b-4950-8974-9e47cabc2e8e,alopecic.si,available,24.99,24.99,medium,low,8,namesilo,,
 51be4c3c-7f2e-425c-9e9d-ab3ee03e8617,monospace.si,resell,,,high,medium,9,"Spaceship, Inc.",06/10/2026 00:00,06/10/2027 00:00
 ce3c444c-e44f-480e-ab96-46609ca94419,mammary.si,available,24.99,24.99,high,low,7,namesilo,,
+61730849-0324-44f7-8e0d-37a2a6da11a5,maidenhead.si,available,12.88,15.48,high,low,10,namecheap,,
+e052f31e-caa0-4aa2-8b58-5caa02f012a1,pignolia.si,available,24.99,24.99,high,low,8,namesilo,,
 e3f24266-e262-42eb-a192-6e4ac67b83e2,talkboard.si,available,24.99,24.99,high,low,9,namesilo,,
 a8a4bfd4-3708-4f36-8778-654d9be3d74e,sunwise.si,resell,,,high,low,7,"Spaceship, Inc.",14/10/2026 00:00,14/10/2027 00:00
 65b114bb-02be-4646-8fd6-84a0baff5c61,kirtle.si,available,24.99,24.99,high,low,6,namesilo,,
 4ef04e96-c385-4690-98b6-4c88b76b0446,collected.si,resell,,,high,medium,9,"Spaceship, Inc.",27/09/2026 00:00,27/09/2027 00:00
+abf7bb14-153e-4558-95b3-172f405e42ce,pyloric.si,available,24.99,24.99,medium,low,7,namesilo,,
+62654912-033e-4ac1-93a8-8950e6249358,pupal.si,available,11.16,11.16,high,low,5,dynadot,,
 6d3142bb-01ce-40dd-9a61-39622e7d3d50,loves.si,resell,,,high,low,5,"Spaceship, Inc.",17/06/2025 00:00,17/06/2027 00:00
 481dd52e-4264-445f-84f3-b2c072735d45,lording.si,available,24.99,24.99,high,low,7,namesilo,,
 0dabab00-16b3-4f9b-9927-2990bd2e018a,rejoicement.si,available,24.99,24.99,high,low,11,namesilo,,
@@ -36,6 +49,7 @@ a8a4bfd4-3708-4f36-8778-654d9be3d74e,sunwise.si,resell,,,high,low,7,"Spaceship, 
 6912dc2e-b5c6-4064-985f-49a465517060,explicative.si,available,24.99,24.99,high,low,11,namesilo,,
 bc0711e3-db78-49db-b60f-95f009892e78,twopence.si,available,12.88,15.48,high,low,8,namecheap,,
 2fd75834-4b48-4b29-aa79-94016bd2cfb6,pentapeptide.si,available,24.99,24.99,high,low,12,namesilo,,
+ce38e402-0f13-450f-9f15-e95545872562,jujitsuka.si,available,24.99,24.99,high,low,9,namesilo,,
 1d26898f-979a-46f5-95be-1066847e317f,ouncer.si,available,11.18,11.18,high,low,6,dynadot,,
 723f00ae-7b29-422a-a1a7-f5b7ddd65c47,pygidium.si,available,12.88,15.48,high,low,8,namecheap,,
 4d917ae7-08cd-48aa-8f0f-fd19c3e29639,irq.si,resell,,,high,low,3,Dynadot Inc,26/09/2026 00:00,26/09/2027 00:00
@@ -45,8 +59,10 @@ c654fe7a-cbef-4ea1-9787-af49e8a5a902,cruive.si,available,24.99,24.99,high,low,6,
 07495dd0-a835-4c86-947a-b66dc457b525,lgn.si,resell,,,high,low,3,Dynadot Inc,26/09/2026 00:00,26/09/2027 00:00
 40d5b89b-5bc0-4ea4-8cf8-e4ac383c3136,wurtzite.si,available,12.88,15.48,high,low,8,namecheap,,
 7c186c77-0e0b-47c6-9dd6-79484bdb9f30,fruitique.si,available,24.99,24.99,high,low,9,namesilo,,
+f09c594e-63ae-420b-a1d8-55acbca0b429,hereditament.si,available,11.16,11.16,high,low,12,dynadot,,
 0cdd5a33-a455-453e-a5d5-c3541fa46f98,tipsy.si,resell,,,high,medium,5,Dynadot Inc,07/06/2026 00:00,07/06/2027 00:00
 9e93d0e6-0bef-4bec-87b0-9b51da0079bb,sublicensee.si,available,24.99,24.99,high,low,11,namesilo,,
+a937aeba-08b4-4f50-bd65-ec61580997df,antiscalant.si,available,24.99,24.99,high,low,11,namesilo,,
 640c99df-e00f-4298-9e16-26e7c4ae60e7,doyley.si,available,12.88,15.48,high,low,6,namecheap,,
 0e2f63ab-6c6d-42e7-a2ea-9a939a1475b3,feebate.si,available,24.99,24.99,high,low,7,namesilo,,
 ccb942c4-36a5-472f-a93c-38730e036c77,gradienter.si,available,12.88,15.48,high,low,10,namecheap,,
@@ -60,36 +76,52 @@ ec6d02cb-873a-4fb1-ae8f-e8f6340a389f,nanodevice.si,available,24.99,24.99,high,lo
 66b5dfe0-e992-4e6b-9400-c9b8bbc23194,myophore.si,available,24.99,24.99,high,low,8,namesilo,,
 1501864c-9daa-4b82-a780-c6546c856c56,filepath.si,available,11.26,11.26,high,low,8,dynadot,,
 111a227c-157b-421b-aa46-845e7300a190,magnecule.si,available,19.7,16.92,high,low,9,porkbun,,
+41f92d2f-aa29-45b6-9380-ce355f84d3a0,cascadura.si,available,24.99,24.99,high,low,9,namesilo,,
 412f0637-d0df-4a40-9915-53ffa709f7ec,selfenergy.si,available,12.88,15.48,high,low,10,namecheap,,
+21ab39ec-2455-4c22-a140-cd924be4fa40,toyful.si,available,24.99,24.99,high,low,6,namesilo,,
 94674deb-82f0-4583-bc38-9e6c284219d4,nanoscratch.si,available,24.99,24.99,high,low,11,namesilo,,
 a7e6ea37-edf6-4875-844e-770b0d3ec0df,faster.si,resell,,,high,medium,6,Atom.com Domains LLC,29/06/2024 00:00,29/06/2027 00:00
+4dd659cb-13e0-48b1-8364-33b76e8ecbdf,peruked.si,available,12.88,15.48,medium,low,7,namecheap,,
 83dfa158-7afa-4a12-8031-3170e0157062,hypervisual.si,available,24.99,24.99,high,low,11,namesilo,,
+146847f7-9381-4829-8d70-c403808dc0c9,colourcast.si,available,24.99,24.99,high,low,10,namesilo,,
 5973fe2d-7789-4c06-ba5c-b4ae55463338,aesthesia.si,available,24.99,24.99,high,low,9,namesilo,,
 e6103bbc-252b-49c8-9fa3-cde3351b91e2,lofting.si,available,24.99,24.99,high,low,7,namesilo,,
 94c8c0fb-f4c1-49a4-bfa6-b4e6bc91256d,sainfoin.si,available,24.99,24.99,high,low,8,namesilo,,
+ccdd58f3-0f9f-4d52-9593-c1eb704ffd5c,coak.si,available,24.99,24.99,high,low,4,namesilo,,
 d5312c0e-5e30-4b03-9601-28c87fdf21df,bosun.si,resell,,,high,medium,5,HOSTING CONCEPTS B.V.,04/10/2026 00:00,04/10/2027 00:00
 97870003-14b7-45ad-8350-ef294112e514,bowlder.si,available,24.99,24.99,high,low,7,namesilo,,
 002b2a81-f6f6-43fb-b93a-38ae05bd94c2,pansaree.si,available,24.99,24.99,high,low,8,namesilo,,
+a68058d3-09fb-4aa7-b46b-c6c2eac75ad4,ankylosaurid.si,available,24.99,24.99,high,low,12,namesilo,,
 82347b6e-baea-4b94-9206-df4fb94ac918,tellurometer.si,available,12.88,15.48,high,low,12,namecheap,,
 dc05e23f-3770-4695-8568-b4dbe1a33db6,alamethicin.si,available,12.88,15.48,high,low,11,namecheap,,
 e46dfcfb-f05d-44e8-9295-1bc92844c4b6,ligula.si,available,24.99,24.99,high,low,6,namesilo,,
 5c5b5ea2-08ae-47ef-ad8c-1c67ad7a8b20,functionary.si,available,24.99,24.99,high,low,11,namesilo,,
+a0b6ccde-6e34-4612-bdfa-f9e8c4442b06,muckraking.si,available,11.16,11.16,high,low,10,dynadot,,
+675eb32b-6cd7-494a-ae31-03abb51537f9,lutjanidae.si,available,24.99,24.99,high,low,10,namesilo,,
+5b02fcf6-2d77-471c-ad95-179df14128c0,maffick.si,available,24.99,24.99,high,low,7,namesilo,,
 e3e17828-9cb9-460f-87bd-60a6afc96492,haplogroup.si,available,24.99,24.99,high,low,10,namesilo,,
 b38674ba-3331-460b-a1b6-f961327c756d,nicknameable.si,available,24.99,24.99,high,low,12,namesilo,,
 eeb8c575-ffde-4305-b842-5e4bbcabc062,tapenade.si,resell,,,high,low,8,Dynadot Inc,08/10/2026 00:00,08/10/2027 00:00
 3983db23-84ca-4d73-afa6-7ccee0fa03c3,shacket.si,available,12.88,15.48,high,low,7,namecheap,,
+a64b620f-7373-4ea1-89d0-944f246db082,simious.si,available,24.99,24.99,high,low,7,namesilo,,
 233859d0-ce24-4b98-a915-50ddeedd75b7,reclean.si,resell,,,high,low,7,Dynadot Inc,26/10/2026 00:00,26/10/2027 00:00
 3adedfda-4786-4a72-a6a3-ed952197be3e,schematize.si,available,12.88,15.48,high,low,10,namecheap,,
 73a72020-f5da-43b9-b2ba-27d0a2434ee3,knotweed.si,available,12.88,15.48,high,low,8,namecheap,,
 816dada3-8757-4367-8cde-cfaaa39076ff,connaisseur.si,available,24.99,24.99,high,low,11,namesilo,,
 899c5ae1-df25-4287-9a4f-dfce9b31bc81,footplate.si,available,24.99,24.99,high,low,9,namesilo,,
+6b6ed31c-df76-4f4b-9524-1c6298918c1b,cyberpark.si,available,24.99,24.99,high,low,9,namesilo,,
 1461fb1d-7306-4149-8595-a2f04ef7b983,nonoperative.si,available,24.99,24.99,high,low,12,namesilo,,
+704af00a-202b-4520-87ac-2840e73a2c35,encampment.si,resell,,,high,low,10,HOSTING CONCEPTS B.V.,06/10/2026 00:00,06/10/2027 00:00
 b53bebaf-31ff-4e14-8429-b7a06f417d76,shoegazing.si,available,24.99,24.99,high,low,10,namesilo,,
 213a477b-ba25-4da5-84b2-645330c61daf,lancelike.si,available,24.99,24.99,high,low,9,namesilo,,
+a4ac3f36-e88f-4513-a597-40338eba2a1e,zettabit.si,available,12.88,15.48,high,low,8,namecheap,,
+51a8e1f9-1923-4933-b344-dd693d0f3f30,resinated.si,available,12.88,15.48,high,low,9,namecheap,,
 8ff2839a-f484-43f0-bd80-b7e64df1c349,griefer.si,available,24.99,24.99,high,low,7,namesilo,,
 44cd64c2-3647-4c30-acf7-7471a071ce53,pyridinium.si,available,24.99,24.99,high,low,10,namesilo,,
 8b4618d9-3072-44ca-ab16-3d8b93a92f75,isoflavone.si,available,24.99,24.99,high,low,10,namesilo,,
+e4db49d2-c8c0-4531-a63a-7c9903fbce08,thwart.si,resell,,,high,low,6,Dynadot Inc,25/09/2026 00:00,25/09/2027 00:00
 f826b315-da02-45e4-ac4b-8ec88c6176b3,keymask.si,available,24.99,24.99,high,low,7,namesilo,,
+c2092f38-27ea-438d-a7ad-8155c3b586b1,smittle.si,available,11.16,11.16,high,low,7,dynadot,,
 640bab15-4b03-4da3-9a4a-dc0a8a1c247c,buttering.si,available,24.99,24.99,high,low,9,namesilo,,
 f7d2c3da-06f3-4f15-98e8-f9054f2478ba,infectiously.si,available,24.99,24.99,high,low,12,namesilo,,
 ff441d3c-ba82-4a9f-b246-3e0f14e441b7,kiva.si,resell,,,high,medium,4,Dynadot Inc,25/09/2026 00:00,25/09/2027 00:00
@@ -97,11 +129,13 @@ c28a101f-2cfa-4614-a81b-38d23347a2a8,collaring.si,available,11.18,11.18,high,low
 9cbc59eb-776b-4c16-bb50-6a6f0de1512e,mouthbrooder.si,available,12.88,15.48,high,low,12,namecheap,,
 e546c6bf-e32f-4516-946b-efc5f58cb01d,exhbn.si,available,24.99,24.99,high,low,5,namesilo,,
 474b2b31-8680-4377-af61-05ede3138c1d,soarer.si,resell,,,high,low,6,Dynadot Inc,03/10/2026 00:00,03/10/2027 00:00
+e17810f3-4b26-4396-a603-47ac722ae02c,puppylike.si,available,24.99,24.99,high,low,9,namesilo,,
 40e56dfa-4f9b-4bc9-ac97-ab167635226b,enseal.si,available,12.88,15.48,high,low,6,namecheap,,
 84f104c3-ce3d-4960-8daa-1bce0c30bfb5,goral.si,resell,,,high,low,5,"Spaceship, Inc.",04/10/2026 00:00,04/10/2027 00:00
 38f366a3-ce3d-4cab-8b10-16f5f4752504,perfect.si,resell,,,high,medium,7,AOI d.o.o.,11/05/2017 00:00,11/05/2028 00:00
 0eb7bcc5-aa8b-4496-bec6-9a4d4e73a62e,puzzlemaster.si,available,24.99,24.99,high,low,12,namesilo,,
 71984aad-9f07-4a22-8565-548cb23a120e,betamimetic.si,available,11.17,11.17,high,low,11,dynadot,,
+b476059e-be9f-4655-a997-9abb5fcc3b40,duduk.si,available,24.99,24.99,high,low,5,namesilo,,
 1014507c-697f-4be1-b48d-51a299749929,bincount.si,available,24.99,24.99,high,low,8,namesilo,,
 bb7fad21-b8a7-4d8f-a6a9-a78a1cfb1a61,microisland.si,available,24.99,24.99,high,low,11,namesilo,,
 5a4d7904-8c58-4125-9e6b-db1ddd035e9d,yashiki.si,available,24.99,24.99,high,low,7,namesilo,,
@@ -116,9 +150,11 @@ c3966cef-5770-4849-aa9a-d8cb9a4f3b8a,moonseed.si,available,24.99,24.99,high,low,
 455c072a-fdcd-4674-b64b-bb9160847337,devictimize.si,available,12.88,15.48,high,low,11,namecheap,,
 0995a917-d392-4da1-bfdc-79822e34616b,newsless.si,available,24.99,24.99,medium,low,8,namesilo,,
 51cd872b-9dc1-4493-adda-15787357298f,underpack.si,available,24.99,24.99,high,low,9,namesilo,,
+30610e7a-586d-46e6-bd8c-058eb19a40da,misrule.si,available,11.16,11.16,high,low,7,dynadot,,
 edeba70f-b8c1-41c5-849c-e817a1d0e20c,rigorousness.si,available,12.88,15.48,high,low,12,namecheap,,
 813b6cae-bf3e-45fb-aef2-6485f7da9198,towable.si,available,24.99,24.99,high,low,7,namesilo,,
 0204f3f7-64b3-4467-a17d-e10cbd31ad25,evolutive.si,resell,,,high,low,9,Dynadot Inc,29/05/2026 00:00,29/05/2027 00:00
+73ec04ea-4c9a-45fa-84f5-b07042ef1ac3,panicled.si,available,11.16,11.16,high,low,8,dynadot,,
 b2d065b5-483b-491e-a3d0-cbf33347487d,angelwing.si,available,24.99,24.99,high,low,10,namesilo,,
 9b246f80-b8d5-4bf7-8687-a8cf5b42e2c4,cinemograph.si,available,12.88,15.48,high,low,11,namecheap,,
 c5b56ed5-b30d-4597-be7d-0c86587c2acd,trefoil.si,resell,,,high,low,7,"Spaceship, Inc.",01/10/2026 00:00,01/10/2027 00:00
@@ -135,6 +171,7 @@ fa523131-dd1d-47d0-9e33-275d7cfd7e76,dhampir.si,available,12.88,15.48,high,low,7
 f0aeb90d-a8bd-485e-bfe9-d697f0121c45,prehybridize.si,available,12.88,15.48,high,low,12,namecheap,,
 746c9784-165b-484f-99fd-d1b536a49e41,dexify.si,resell,,,high,low,6,Dynadot Inc,01/10/2026 00:00,01/10/2027 00:00
 3dcf2b55-47f7-4df7-9a26-26fd7b4a4c65,harpooner.si,available,11.21,11.21,high,low,9,dynadot,,
+4e03a00b-77aa-42cf-9d99-4001c5e37969,disposer.si,available,24.99,24.99,high,low,8,namesilo,,
 920cc0b6-bd7d-4222-b6e2-07d8c92bbb4b,gemination.si,available,24.99,24.99,high,low,10,namesilo,,
 5703b4c4-029b-4270-ba29-68fcb8295f49,ooff.si,available,24.99,24.99,high,low,4,namesilo,,
 d1686760-8ccd-40a9-8fd3-cc5d4a2b3d59,parnassia.si,available,11.28,11.28,high,low,9,dynadot,,
@@ -144,11 +181,15 @@ dbcf5d7d-9582-4ec6-834e-f81db43b6cc7,patissier.si,available,24.99,24.99,high,low
 59df2b58-5c5a-425c-abef-8274d3bab2dd,dybbuk.si,available,24.99,24.99,high,low,6,namesilo,,
 97d3af0a-0418-4a6f-b278-888a01634d46,heehee.si,available,12.88,15.48,high,low,7,namecheap,,
 2bf02040-91a0-46db-bf0c-b375ff6ec300,silker.si,available,11.14,11.14,high,low,6,dynadot,,
+88f6eb7b-2064-4a33-8a8e-30204945060e,resupine.si,available,24.99,24.99,medium,low,8,namesilo,,
+098cd50a-cfab-4ac0-8d0d-896a8a90ea29,pecs.si,resell,,,high,low,4,"Spaceship, Inc.",06/10/2026 00:00,06/10/2027 00:00
 bc1dc6d4-2dc1-4a1f-ad97-5595e9272a06,magistracy.si,available,24.99,24.99,high,low,10,namesilo,,
 789aee70-34ce-4bac-be16-ef8ee06c70d8,lamburger.si,available,11.17,11.17,high,low,9,dynadot,,
 27a44409-0e39-4302-a04c-c239843d1b7f,scalenus.si,available,11.18,11.18,high,low,8,dynadot,,
+06b4f22e-5b2b-4380-abec-3d37cb43b55c,fardel.si,available,24.99,24.99,high,low,6,namesilo,,
 942b50d7-bdb3-4de0-a896-6a7e157eaf77,cuprate.si,resell,,,high,low,7,AOI d.o.o.,21/10/2026 00:00,21/10/2027 00:00
 437771da-9152-41e3-a5ed-d7ea6f1351f5,pewee.si,available,11.21,11.21,high,low,5,dynadot,,
+ea37ea81-8df3-4c60-b12c-e089c65becb1,endorse.si,resell,,,high,low,7,AOI d.o.o.,22/10/2024 00:00,22/10/2027 00:00
 dc389384-ea3c-4516-a2bd-8fc9395c7e1d,imperfective.si,available,24.99,24.99,high,low,12,namesilo,,
 f13319ea-d499-482d-b698-81331c0a8839,disagrees.si,available,19.85,17.04,medium,low,9,porkbun,,
 1d497892-4242-4d9f-97b6-7be96cb424b7,geoboard.si,available,11.26,11.26,high,low,8,dynadot,,
@@ -161,16 +202,21 @@ df429982-6a4e-4bb1-a5b9-70590ba467f9,permeance.si,available,12.88,15.48,high,low
 9ac1a2ec-d862-409e-85ed-3e81d4c3dcb5,capitalizer.si,resell,,,high,low,11,"NicNames, Inc.",02/10/2026 00:00,02/10/2027 00:00
 b0f46555-53de-4f4e-a400-961e34e8dc4e,artware.si,resell,,,high,low,7,Dynadot Inc,02/10/2026 00:00,02/10/2027 00:00
 7dde5c21-a82b-45a6-a787-a98b39e5e91a,motherly.si,resell,,,high,low,8,"Spaceship, Inc.",07/10/2026 00:00,07/10/2027 00:00
+a7129cb1-0d39-47d0-8a25-9717fb7e193a,pentaprism.si,available,12.88,15.48,high,low,10,namecheap,,
 fafe5d2a-3ca3-463d-a1ae-231b5fea305c,zompire.si,available,24.99,24.99,high,low,7,namesilo,,
+952652a4-8a3a-4c8f-8dc4-f27742106d7b,blench.si,available,12.88,15.48,high,low,6,namecheap,,
 3f413fa4-1aae-4eeb-b59e-92ff2d6a090d,cooption.si,available,24.99,24.99,high,low,9,namesilo,,
 a9e8b5c8-64be-4ebf-8eec-f4f4d6e66b87,vtvm.si,available,24.99,24.99,high,low,4,namesilo,,
 05b18bbb-a43c-4fbf-ab9c-4e760126fb46,survived.si,resell,,,high,low,8,"Spaceship, Inc.",07/10/2026 00:00,07/10/2027 00:00
+8372b30d-06a9-4565-a499-a1d5f6172355,potestate.si,available,24.99,24.99,high,low,9,namesilo,,
 98e1cf4f-8807-4793-b9d2-20486c44a554,dareful.si,available,24.99,24.99,high,low,7,namesilo,,
 8a9c60a1-dd62-4ecf-a3f3-9ba7a9c57509,interduce.si,available,12.88,15.48,high,low,9,namecheap,,
 e6c4e958-2938-4d76-8a6e-4e6211273de4,subdiagonal.si,available,24.99,24.99,high,low,11,namesilo,,
 4c46b29f-d42c-4d04-bbef-e12abef46cb5,skip.si,resell,,,high,low,4,AOI d.o.o.,29/11/2024 00:00,29/11/2027 00:00
 d5347510-b01b-4103-96d8-bad6c6689470,dolphinarium.si,available,24.99,24.99,high,low,12,namesilo,,
 8851a6d5-9fb3-4323-b908-69078b460ad2,autographing.si,available,24.99,24.99,high,low,12,namesilo,,
+e3999539-c5ef-476e-bd1b-d3d53a188dde,quietening.si,available,24.99,24.99,high,low,10,namesilo,,
+dfd3079b-61a7-4a60-98cc-238cf597d2e0,collationer.si,available,24.99,24.99,high,low,11,namesilo,,
 e7da0f5d-c7ce-4e73-8558-21badd83f994,dunner.si,available,24.99,24.99,high,low,6,namesilo,,
 3b51da94-780b-485e-8735-8127ac79a775,dividend.si,resell,,,high,medium,8,AOI d.o.o.,04/07/2024 00:00,04/07/2027 00:00
 95b235c3-06f5-4257-bd5a-97892a42489f,hoggard.si,available,11.18,11.18,high,low,7,dynadot,,
@@ -186,10 +232,12 @@ e8d31772-2c86-467e-9022-c2eb16a764fe,wetten.si,resell,,,high,medium,6,AOI d.o.o.
 5b08063f-77d3-4beb-970a-4a22373e6fb3,ezine.si,resell,,,high,low,6,"Spaceship, Inc.",01/10/2026 00:00,01/10/2027 00:00
 85f3cca5-18fc-4b32-8297-2761fb413b6f,ceili.si,available,12.88,15.48,high,low,5,namecheap,,
 6fc1b287-02ea-4f6f-9853-946dae8ceb84,stereopure.si,available,11.21,11.21,high,low,10,dynadot,,
+eae08284-52c8-4f0e-88fe-26b9f67fe9b4,costliness.si,available,24.99,24.99,high,low,10,namesilo,,
 26a63a81-6d58-44ac-82fb-df9677f53d35,belter.si,resell,,,high,low,6,Atom.com Domains LLC,16/10/2026 00:00,16/10/2027 00:00
 56be5e25-3020-4ed4-92dd-999535bf815f,broodstock.si,available,24.99,24.99,high,low,10,namesilo,,
 c5b10477-c156-48a1-becf-e05b32346915,silphium.si,available,12.88,15.48,high,low,8,namecheap,,
 18f2a479-4a75-4bd7-8107-a3659ffb0c1a,untying.si,available,11.28,11.28,high,low,7,dynadot,,
+82608fba-d8cd-4155-b3b7-596f52f990dc,cururo.si,available,24.99,24.99,high,low,6,namesilo,,
 79db3301-d508-4d77-9a34-94694a1fc483,foreslope.si,available,11.14,11.14,high,low,9,dynadot,,
 d80addb3-2e95-48ee-9751-3df2315cea04,statoscope.si,available,24.99,24.99,high,low,10,namesilo,,
 982ae300-f642-4a18-8136-8f2109236eb3,away.si,resell,,,high,medium,4,AOI d.o.o.,15/09/2025 00:00,15/09/2027 00:00
@@ -203,6 +251,7 @@ db18641d-5dcb-4801-9c3e-48c9c252d559,racerunner.si,available,11.28,11.28,high,lo
 e5d4cb08-287d-4bde-a67f-a12450a23456,malefic.si,available,24.99,24.99,high,low,7,namesilo,,
 08273dfc-ff70-4ea0-8ea9-a73f47fbd976,forgiver.si,available,24.99,24.99,high,low,8,namesilo,,
 e3056e64-fe61-4739-8884-be377d37464c,domeshaped.si,available,24.99,24.99,high,low,11,namesilo,,
+88226a02-d42a-4a5f-beaa-f6bef52209ca,dealfish.si,available,24.99,24.99,high,low,8,namesilo,,
 639f083d-19f0-4f88-a616-bd227d1d6036,haunce.si,available,11.14,11.14,high,low,6,dynadot,,
 d2ab763f-af2a-4d56-930e-57fb99252990,kickathon.si,available,11.14,11.14,high,low,9,dynadot,,
 882ab535-eda0-41cb-a5cf-645b80d66de2,datholite.si,available,10.79,21.99,high,low,9,godaddy,,
@@ -215,6 +264,7 @@ c738a210-2d22-44f3-91e0-482491594172,scuttling.si,available,24.99,24.99,high,low
 fa945031-27b1-4ad1-b036-6ab1d38fbd7d,lightable.si,available,24.99,24.99,high,low,9,namesilo,,
 58ad668b-696b-4e06-b049-398af90297a1,adequateness.si,available,12.88,15.48,high,low,12,namecheap,,
 c98088ab-d7be-45a0-8dd9-a533be60b857,swaness.si,available,24.99,24.99,high,low,7,namesilo,,
+8c9ff8de-ae0c-461b-9d55-a7754584c369,handclasp.si,available,24.99,24.99,high,low,9,namesilo,,
 5bcd7dd3-d347-4ff6-a6d4-5571590a2aa9,doctoring.si,resell,,,high,low,9,HOSTING CONCEPTS B.V.,02/10/2026 00:00,02/10/2027 00:00
 5caaa41d-426c-47a1-8257-7dc68781f237,ristra.si,available,19.7,16.92,high,low,6,porkbun,,
 b9be18e7-3ca1-4f32-b06b-3e5409af376a,phone.si,resell,,,high,low,5,AOI d.o.o.,06/06/2007 00:00,27/05/2028 00:00
@@ -223,10 +273,13 @@ ab12043c-3d6a-4e30-8255-20f34c7b6322,setophaga.si,available,12.88,15.48,high,low
 fa325acf-2694-4304-b9c2-8275f27f7c8e,ridiculed.si,available,24.99,24.99,medium,low,9,namesilo,,
 77d92240-ae0b-407d-8e6d-a86e931096fb,overreading.si,available,24.99,24.99,high,low,11,namesilo,,
 3c9a59cf-b272-432b-8a1b-970b47cff8a3,unstrain.si,available,12.88,15.48,high,low,8,namecheap,,
+86d3573c-8092-4915-8052-c2fc3a90cb0b,mucker.si,available,12.88,15.48,high,low,6,namecheap,,
 9237c626-06db-427f-81ab-8c7a1d8a6212,infocast.si,resell,,,high,low,8,"Spaceship, Inc.",10/10/2026 00:00,10/10/2027 00:00
 d1bf98db-bd44-4ade-b368-8fea4d6002eb,nonsecret.si,available,24.99,24.99,high,low,9,namesilo,,
 bf162587-cb07-461c-8a53-b005df992b03,overstress.si,available,24.99,24.99,high,low,10,namesilo,,
+c0dcaaa6-7c23-4f8b-bc78-b0d4c4939061,communalize.si,available,24.99,24.99,high,low,11,namesilo,,
 b24381ad-e307-4dfc-9c3c-302d7cb6b4cb,chair.si,resell,,,high,low,5,AOI d.o.o.,23/07/2025 00:00,23/07/2027 00:00
+bc6cddb1-5357-4bae-9c79-998c2dd78e03,orphaned.si,available,11.16,11.16,high,low,8,dynadot,,
 b81a552e-ae76-4684-b89e-666a59719b9a,abundary.si,available,11.26,11.26,high,low,8,dynadot,,
 998818b1-dc93-4404-9a92-117c0db473a6,methanolic.si,available,12.88,15.48,high,low,10,namecheap,,
 1b457021-a5e6-4a21-b30d-ad6fd297a45c,cacogenic.si,available,24.99,24.99,medium,low,9,namesilo,,
@@ -234,9 +287,12 @@ b81a552e-ae76-4684-b89e-666a59719b9a,abundary.si,available,11.26,11.26,high,low,
 a084e1da-ca0b-4ccc-959e-0e0e594efa57,outedge.si,available,24.99,24.99,high,low,7,namesilo,,
 554e5c7b-a800-4e8e-b693-6d5649fe6666,dronist.si,available,11.18,11.18,high,low,7,dynadot,,
 c2455485-5c63-4473-8de4-d14543667813,multibridge.si,available,12.88,15.48,high,low,11,namecheap,,
+f12af0cb-985a-4474-8225-3deaa640aa1d,paean.si,resell,,,high,low,5,"NicNames, Inc.",05/10/2026 00:00,05/10/2027 00:00
+e6b03d64-4f1e-4031-a642-27aeb0481540,cayuse.si,available,24.99,24.99,high,low,6,namesilo,,
 1b172874-08a1-4215-92c0-c64d6d58b600,locavorous.si,available,24.99,24.99,high,low,10,namesilo,,
 1c1f439b-7d3d-4b1d-8526-da8e433eeac5,plow.si,resell,,,high,low,4,"Spaceship, Inc.",20/09/2026 00:00,20/09/2027 00:00
 d5018885-15fb-4bfb-ba54-035e6131b52d,overstitch.si,available,24.99,24.99,high,low,10,namesilo,,
+1e9148db-efbe-4acf-904e-07651cc8db03,reinvested.si,available,24.99,24.99,high,low,10,namesilo,,
 61218551-2a07-47d5-9d2d-c51bacadf829,oyamel.si,available,24.99,24.99,high,low,6,namesilo,,
 37c97263-d983-4080-9eef-e88ac1a41e5f,sicamore.si,available,19.85,17.04,high,low,8,porkbun,,
 cc81d605-5e86-4b0d-8958-4701ee043d12,fruitgrower.si,available,24.99,24.99,high,low,11,namesilo,,
@@ -244,6 +300,7 @@ cc81d605-5e86-4b0d-8958-4701ee043d12,fruitgrower.si,available,24.99,24.99,high,l
 80517b20-03d1-461f-b0fb-5a5e294b9bbf,warrantor.si,resell,,,high,low,9,Atom.com Domains LLC,13/10/2026 00:00,13/10/2027 00:00
 dbd8d4de-ab37-4c70-8dbc-399dcdc9c994,youngify.si,available,12.88,15.48,high,low,8,namecheap,,
 527785d5-3f8b-4e80-adc9-755fc6d8d810,belgard.si,available,11.21,11.21,high,low,7,dynadot,,
+599c1129-3b94-429c-b6ab-87205b1ae94f,gratefull.si,available,12.88,15.48,high,low,9,namecheap,,
 59bcd010-a854-427d-b3ec-eeedfc5be0d1,memsahib.si,available,24.99,24.99,high,low,8,namesilo,,
 c32d7d9e-4263-480a-9df7-ad9210f80fd7,astakine.si,available,12.88,15.48,high,low,8,namecheap,,
 3f9e7348-a4e3-41d4-b5a6-0a9884abc463,sectorise.si,available,24.99,24.99,high,low,9,namesilo,,
@@ -264,22 +321,33 @@ f08233a1-7252-4ca0-9a5d-b42872666772,turca.si,available,24.99,24.99,high,low,5,n
 1ef5f7da-9b89-4f91-9ae6-478e2970fc6c,ogre.si,resell,,,high,medium,4,"Spaceship, Inc.",23/09/2026 00:00,23/09/2027 00:00
 8afdef79-b0f6-4db2-a0aa-865df6af122a,biosulfur.si,available,12.88,15.48,high,low,9,namecheap,,
 6ab87717-9163-4841-9ea3-0103eb83874c,forest.si,resell,,,high,medium,6,AOI d.o.o.,04/05/2025 00:00,04/05/2028 00:00
+312b9aac-0ada-4e59-9f7a-86f935d44549,outbred.si,available,11.16,11.16,high,low,7,dynadot,,
 6e0f5eef-9648-4e45-8a48-515ef915f2e7,unfurling.si,available,24.99,24.99,high,low,9,namesilo,,
+3dfcc0e8-847d-492e-be79-f3ebc17f73b1,profilometer.si,available,24.99,24.99,high,low,12,namesilo,,
 9b5565dd-5ed0-4428-8d8e-514f475fabf8,deacetylase.si,available,24.99,24.99,high,low,11,namesilo,,
+26e5381a-5643-4c29-b9fb-85ab382a065e,meidan.si,available,12.88,15.48,high,low,6,namecheap,,
 406d13f1-40c5-484d-a1c1-f5132bab834d,aquarist.si,available,24.99,24.99,high,low,8,namesilo,,
+f1fcb16b-990f-45cc-a1d8-983d571e61b0,lightful.si,available,11.16,11.16,high,low,8,dynadot,,
 59bb1913-6817-4e02-8569-14a82bada4c2,folksinger.si,available,24.99,24.99,high,low,11,namesilo,,
 3663ad85-9ae9-4755-b429-94c167a4bcd0,bino.si,resell,,,high,low,4,Atom.com Domains LLC,20/09/2026 00:00,20/09/2027 00:00
 a1e0be79-9b5d-4a16-97df-221ce9cff608,buffaloburger.si,available,12.88,15.48,medium,low,13,namecheap,,
+a2b74e53-20a3-4118-8fda-a9e413cbe7d2,pastelike.si,available,24.99,24.99,high,low,9,namesilo,,
 48e3fb64-7aca-45f7-bf32-b77fd9143ee9,aracari.si,available,24.99,24.99,high,low,7,namesilo,,
 26d39b0f-099d-4c80-bc6a-bf65182e59ec,reclined.si,available,24.99,24.99,high,low,8,namesilo,,
 3616df3b-f599-4678-8ca5-f1b38b95a24d,vaporiser.si,available,11.21,11.21,high,low,9,dynadot,,
+8d1402d1-9d2f-4db3-be75-7a073351b258,dionaea.si,available,24.99,24.99,high,low,7,namesilo,,
 a4ee67e8-a9c4-4938-9373-580847748a38,biobutanol.si,available,24.99,24.99,high,low,10,namesilo,,
+8051bcdb-37a0-4ffe-ad75-8a73f1e875fa,clackety.si,available,24.99,24.99,high,low,8,namesilo,,
+1e7455b6-3f55-43bf-9a9f-8277f8f7ad7e,marginalia.si,resell,,,high,medium,10,"Spaceship, Inc.",06/10/2026 00:00,06/10/2027 00:00
 94321017-3afe-4d60-8ce5-8c25d3c0390d,wavetable.si,resell,,,high,low,9,Dynadot Inc,06/10/2026 00:00,06/10/2027 00:00
+03771ddf-b776-4d96-99b1-a8d24abf018c,pushful.si,available,24.99,24.99,high,low,7,namesilo,,
+17b21d6c-b466-4708-a2fb-19d7e6778bc6,sulking.si,available,12.88,15.48,high,low,7,namecheap,,
 c3fdb720-7736-4c71-97dd-4a687ffc871b,dolphinspeak.si,available,24.99,24.99,high,low,12,namesilo,,
 e0f4651e-5504-41b6-b8f0-56584aaace59,houstonia.si,available,11.14,11.14,high,low,9,dynadot,,
 0a54140b-10d8-4f7b-a694-e28e6ac61eb8,aircraftman.si,available,11.18,11.18,high,low,11,dynadot,,
 18846296-f7d3-44a6-a558-5d404500579a,recumbence.si,available,12.88,15.48,high,low,10,namecheap,,
 7bb8a626-68b3-4898-8286-6c01b43c9ef1,broomcorn.si,available,24.99,24.99,high,low,9,namesilo,,
+acfb08e9-9501-4083-8be1-823953992521,mortgagor.si,available,12.88,15.48,high,low,9,namecheap,,
 a88d097c-8930-4fec-a8ac-f80b70209a98,ebenaceae.si,available,12.88,15.48,high,low,9,namecheap,,
 68b54c06-3488-4705-8299-4fd914426999,yelping.si,available,24.99,24.99,high,low,7,namesilo,,
 de8a9a60-578a-48a2-b8a0-945a64a438a4,zonetime.si,available,12.88,15.48,high,low,9,namecheap,,
@@ -289,12 +357,18 @@ f49ab3a6-995f-4d7b-936a-508a3ff83f0a,tripeptide.si,available,24.99,24.99,high,lo
 eda159ac-b659-4f39-bb19-1d394eadacf3,serious.si,resell,,,high,medium,7,INWX GmbH,22/10/2024 00:00,22/10/2027 00:00
 085fe50d-0baf-4fcc-baa7-a900345e0a9f,topiarist.si,available,12.88,15.48,high,low,9,namecheap,,
 f8c2f9a6-8364-4184-8abf-602d28bb3eae,newsjacker.si,available,19.9,17.09,high,low,10,porkbun,,
+659e0a47-f1ae-48c5-8858-93cf913b5494,rutile.si,resell,,,high,low,6,"Spaceship, Inc.",08/10/2026 00:00,08/10/2027 00:00
 1a22e434-c5f4-4aaa-825e-89f622057102,fruiteress.si,available,11.26,11.26,high,low,10,dynadot,,
 5ef43f65-55c8-4de4-9825-562a25356181,cybermuseum.si,available,24.99,24.99,high,low,11,namesilo,,
+66844dc5-71cc-4a2e-bba2-5552ae53c508,suckled.si,available,24.99,24.99,high,low,7,namesilo,,
 ff788987-4378-48bc-8787-3531ee9595e4,purry.si,available,12.88,15.48,high,low,5,namecheap,,
 70d898aa-cd82-4d68-8a4d-a9ef34f30ea1,astrocytic.si,available,11.21,11.21,medium,low,10,dynadot,,
+243bb81c-6d85-48ba-920b-cea1e5f0ff34,moderatism.si,available,11.16,11.16,high,low,10,dynadot,,
 b14c289b-52d4-4a59-a7de-f643a3e76492,foreintend.si,available,12.88,15.48,high,low,10,namecheap,,
+bd08774a-993e-4691-a98e-c9a728eef931,ipecac.si,available,11.16,11.16,high,low,6,dynadot,,
+60631244-353f-4713-96b8-672336daccee,orthopnea.si,available,12.88,15.48,high,low,9,namecheap,,
 24043217-661e-48f5-bf0c-b1d03953e22f,cosettler.si,available,12.88,15.48,high,low,9,namecheap,,
+666baf70-dd85-46bb-8fc7-c08b6e7160b6,meriones.si,available,12.88,15.48,high,low,8,namecheap,,
 c38d03e1-a7c5-4a99-9751-db482eeed621,obligational.si,available,24.99,24.99,high,low,12,namesilo,,
 29d325c4-d034-4d61-a57e-5bfcfcad4f8c,windling.si,available,12.88,15.48,high,low,8,namecheap,,
 b9686625-137d-4f06-add1-eaeeab66a170,lepadoid.si,available,11.14,11.14,high,low,8,dynadot,,
@@ -302,13 +376,17 @@ b9686625-137d-4f06-add1-eaeeab66a170,lepadoid.si,available,11.14,11.14,high,low,
 630b834a-ea45-49ff-a821-c9cecf264ece,flannelboard.si,available,24.99,24.99,high,low,12,namesilo,,
 e6306c7e-a53c-484b-8338-5323a82d338d,educamate.si,available,12.88,15.48,high,low,9,namecheap,,
 93884339-9a54-4a08-94fe-51d8a6cf1a0d,liken.si,resell,,,high,low,5,"Spaceship, Inc.",03/10/2026 00:00,03/10/2027 00:00
+85019dea-9991-4c62-b286-0f71527e9d25,percussive.si,available,24.99,24.99,high,low,10,namesilo,,
+529fa5c4-5c7b-43ae-b16d-80b659c7f7d2,hydrographic.si,available,24.99,24.99,high,low,12,namesilo,,
 d21ae3d5-2a9f-4ba2-9f5f-9d164c4f2d4b,preanalyse.si,available,24.99,24.99,high,low,10,namesilo,,
 06f787f4-f3e6-4945-803b-aac6f833aa70,romanism.si,available,24.99,24.99,high,low,8,namesilo,,
 790a4dbf-e1b8-4243-8423-6250219d6499,microjet.si,resell,,,high,low,8,Dynadot Inc,05/10/2026 00:00,05/10/2027 00:00
 f8328021-bb88-42a1-b72b-8e127d9c3bfb,cowboy.si,resell,,,high,low,6,"Spaceship, Inc.",19/07/2025 00:00,19/07/2027 00:00
+2a91e64f-da61-49d8-a78a-ab170fcef621,gastroscope.si,available,24.99,24.99,high,low,11,namesilo,,
 3626574c-66ee-44ba-8b22-27c23d2a5231,headlighting.si,available,12.88,15.48,high,low,12,namecheap,,
 09742486-bc4a-4d5d-82bc-f041692fbb8f,repaired.si,resell,,,high,low,8,Dynadot Inc,03/10/2026 00:00,03/10/2027 00:00
 d67a876d-0804-40ac-9bc7-c22e5441ac5a,microcensus.si,available,12.88,15.48,high,low,11,namecheap,,
+69e69f96-b106-4420-ba1e-aeab461ab5b6,maplet.si,available,12.88,15.48,high,low,6,namecheap,,
 2f44ecb7-c76e-41e5-bef1-2656424b4fa5,epicranium.si,available,12.88,15.48,high,low,10,namecheap,,
 54346d3d-504a-4b61-b38d-851dad0639c1,dishwash.si,available,24.99,24.99,high,low,8,namesilo,,
 6ee23b2f-4a91-4d3d-a2cf-4b86d6dfbb77,cwa.si,resell,,,high,low,3,Dynadot Inc,26/09/2026 00:00,26/09/2027 00:00
@@ -316,9 +394,11 @@ d67a876d-0804-40ac-9bc7-c22e5441ac5a,microcensus.si,available,12.88,15.48,high,l
 9e6a884f-fcb0-43b5-a6bb-6f34f85efaea,plumper.si,available,12.88,15.48,high,low,7,namecheap,,
 2aa7eb8d-afa5-481d-8a12-1ac306b5e368,reorganiser.si,available,24.99,24.99,high,low,11,namesilo,,
 30bf16da-f7e5-4da1-a862-cc876ccedc99,camelopard.si,available,11.16,11.16,high,low,10,dynadot,,
+1d704241-678e-47c2-b654-00b7a94ce96c,sleepwalk.si,resell,,,high,low,9,Dynadot Inc,18/10/2026 00:00,18/10/2027 00:00
 f8626679-ed81-4f87-8878-379cfa5726c7,corncockle.si,available,19.75,16.96,high,low,10,porkbun,,
 032931c8-913c-42c7-9c90-aa36f08e792e,spirolactone.si,available,11.14,11.14,high,low,12,dynadot,,
 da9ac68c-5834-4f4b-b52d-a6a89a49b90f,wauve.si,available,24.99,24.99,high,low,5,namesilo,,
+10a96cd6-33e0-4b87-a9a7-ddefe2b1c7fd,plutophile.si,available,24.99,24.99,high,low,10,namesilo,,
 c031f1e3-edca-4d80-8cb4-d0781863858f,least.si,resell,,,high,low,5,Atom.com Domains LLC,26/09/2026 00:00,26/09/2027 00:00
 cab9d416-5b66-41fe-8c36-538ec6852d14,quiche.si,resell,,,high,low,6,Dynadot Inc,02/10/2026 00:00,02/10/2027 00:00
 bbc0a98c-1ff5-4b4f-925e-0a90d2c6d447,baserunners.si,available,24.99,24.99,medium,low,11,namesilo,,
@@ -327,11 +407,14 @@ bbc0a98c-1ff5-4b4f-925e-0a90d2c6d447,baserunners.si,available,24.99,24.99,medium
 5313b820-d43f-4438-810a-eb57d4d51a9e,friendlike.si,available,12.88,15.48,high,low,10,namecheap,,
 98f79e2d-40f0-4c62-8abe-9800b3f1dcd2,clothmaking.si,available,11.18,11.18,high,low,11,dynadot,,
 d63755d4-a706-4649-a1be-c85293bf7f97,outrotation.si,available,24.99,24.99,high,low,11,namesilo,,
+8ec990e3-50ca-413a-b4d5-4a926881efe9,conformateur.si,available,11.16,11.16,high,low,12,dynadot,,
 ffc844fa-e777-435e-8adf-cc2dda988e48,roosting.si,available,24.99,24.99,high,low,8,namesilo,,
 5d329cf6-bf99-40f1-adcb-fa0ea68cb8b1,arrau.si,available,24.99,24.99,high,low,5,namesilo,,
+5a80880b-1ea2-4db3-b57f-6a593b9d48c0,piriform.si,resell,,,high,low,8,"Spaceship, Inc.",17/10/2026 00:00,17/10/2027 00:00
 502e48b0-9d56-429c-bd3b-91059b7aea9a,gentle.si,resell,,,high,low,6,Dynadot Inc,04/10/2024 00:00,04/10/2027 00:00
 55c280e6-5f6b-41c3-a940-b5532ec660e3,walking.si,resell,,,high,low,7,Dynadot Inc,04/12/2025 00:00,04/12/2027 00:00
 824c8274-4b1f-4aa0-9f1f-57875377286d,cowkid.si,available,11.26,11.26,high,low,6,dynadot,,
+2f36332e-8b3f-4f20-a7f5-8282131185d3,petiole.si,available,24.99,24.99,high,low,7,namesilo,,
 dab682dc-6ec6-4cf8-89ef-2ef57604dcef,croppy.si,available,12.88,15.48,high,low,6,namecheap,,
 11a013c4-a2ce-443b-aa97-b742a962fcc2,penetrator.si,resell,,,high,low,10,"Spaceship, Inc.",10/10/2026 00:00,10/10/2027 00:00
 f49d10cf-f5ce-4d0c-bc12-28b70a29a20a,changement.si,available,12.88,15.48,high,low,10,namecheap,,
@@ -342,50 +425,74 @@ a61f3378-f8f3-4fa5-98a9-9e91d171e415,diorite.si,resell,,,high,low,7,Dynadot Inc,
 7171b7da-d362-43d9-89b7-6a3ce3e52ec2,kids.si,resell,,,high,low,4,AOI d.o.o.,01/04/2017 00:00,01/04/2028 00:00
 1b07cddb-cd41-4411-9235-cc11f58e9e87,stubbornness.si,available,12.88,15.48,high,low,12,namecheap,,
 0ca504df-fc36-44b1-813e-cee57bcac1b5,sesma.si,available,19.9,17.09,high,low,5,porkbun,,
+a9afca4f-ce2f-4e39-a4c9-83eecda78c49,nunchuck.si,available,24.99,24.99,high,low,8,namesilo,,
 eef6fad0-df25-4dd3-b9d6-2bbd089dda32,ironmaking.si,available,24.99,24.99,high,low,10,namesilo,,
+edb3082f-6212-4ddc-8c33-17f9746819eb,ovine.si,available,11.16,11.16,high,low,5,dynadot,,
 33e3aa7b-e7c5-4df3-b9a0-e7c69466bde6,fluorosensor.si,available,24.99,24.99,high,low,12,namesilo,,
+a5da335e-dab5-4d06-a54b-73b4cc4704e8,enamelware.si,available,12.88,15.48,high,low,10,namecheap,,
 bb84cf9d-fac8-44c3-9a2b-3ce3a5257e5e,animatrix.si,available,12.88,15.48,high,low,9,namecheap,,
 4e97e25d-661c-4efd-b74e-f77adac51979,unionized.si,available,24.99,24.99,high,low,9,namesilo,,
+19d761f2-4bee-411d-9bef-27ce9d63642c,snowicane.si,available,24.99,24.99,high,low,9,namesilo,,
+35fcc9c9-6a23-4636-931e-cdf44213bad6,retrousse.si,available,12.88,15.48,high,low,9,namecheap,,
 053f029d-f82d-4a5f-9090-28adf48b7db8,healsome.si,available,24.99,24.99,high,low,8,namesilo,,
 88710767-fdd0-4e05-af64-cf210c10f5fd,compressing.si,resell,,,high,low,11,OpusDNS GmbH,05/10/2026 00:00,05/10/2027 00:00
+f762e77f-8cae-4385-9ea0-2c34d1b73712,infraclass.si,available,24.99,24.99,high,low,10,namesilo,,
 3a09320c-6fe7-47d7-9acb-5d89aa7a152f,singout.si,available,12.88,15.48,high,low,8,namecheap,,
 54a29953-88cd-45cf-b6a7-cf1502e9d61a,cherch.si,available,24.99,24.99,high,low,6,namesilo,,
 71e8fdd7-73b2-476e-ab07-0eac058b80c0,roselike.si,available,12.88,15.48,high,low,8,namecheap,,
 68644a07-98ad-4eed-a0e2-39ffa40c37a3,retrovirus.si,available,24.99,24.99,high,low,10,namesilo,,
 6fdb1d19-e030-46cd-9e73-8cb0e44f8761,jagged.si,resell,,,high,low,6,Atom.com Domains LLC,01/10/2026 00:00,01/10/2027 00:00
+3bd8d428-49a6-4301-8d42-ec172d2b7643,incog.si,resell,,,high,medium,5,Dynadot Inc,06/10/2026 00:00,06/10/2027 00:00
 2ec2e9d3-4e4b-4f8e-b982-9c834d0f678c,wereowl.si,available,24.99,24.99,high,low,7,namesilo,,
 ebadc4a3-0ff7-4d6b-83c5-5cde7a556139,embroiders.si,available,24.99,24.99,medium,low,10,namesilo,,
 943470a6-7287-463f-b8a5-fd373222f532,hulke.si,available,24.99,24.99,high,low,5,namesilo,,
 c2685d7b-24bf-442a-bcdc-d130f8bcb1a7,lifehack.si,resell,,,high,medium,8,Netim SARL,25/09/2026 00:00,25/09/2027 00:00
+b0f527c6-0b25-4808-ac45-a8f384965fdd,retrochoir.si,available,24.99,24.99,high,low,10,namesilo,,
 557a9e88-d312-47f6-a885-e1cec97cb364,tritanopic.si,available,11.18,11.18,high,low,10,dynadot,,
 642d7d24-9350-4017-adb0-527448edb93a,redirector.si,resell,,,high,medium,10,"Namecheap, Inc.",11/10/2026 00:00,11/10/2027 00:00
 d7c3ecf5-12ad-4021-b2b2-0f8e1c69e1b3,saltlike.si,available,24.99,24.99,high,low,8,namesilo,,
+e8b50c8a-8107-48c4-b061-c95c2c1a8099,adherend.si,available,24.99,24.99,high,low,8,namesilo,,
 0562dfc0-6acb-42ef-a054-d1a8e2bd1f9c,kouros.si,available,12.88,15.48,high,low,6,namecheap,,
+7a0d8812-e55a-4a22-a3c9-d10e78d6fa91,paracosmos.si,available,24.99,24.99,high,low,10,namesilo,,
 bdf174cb-4ebc-499a-a102-65110df125d8,ohmigod.si,available,12.88,15.48,high,low,7,namecheap,,
 9f48f8b9-525b-4b53-b171-de2f04788cf9,nonthermal.si,available,24.99,24.99,high,low,10,namesilo,,
 c2663ec0-b157-4fe1-85d0-9a2623203c5b,brontosaur.si,available,24.99,24.99,high,low,10,namesilo,,
-af29a1ec-b45f-4199-a753-7c5062f7dc9d,sandgrouse.si,available,12.88,15.48,high,low,11,namecheap,,
+af29a1ec-b45f-4199-a753-7c5062f7dc9d,sandgrouse.si,available,11.16,11.16,high,low,11,dynadot,,
 99c3d890-3175-42ce-a40e-f025603efce7,epithelise.si,available,12.88,15.48,high,low,10,namecheap,,
 227d5f36-915a-407e-bc82-b36240dc6b5d,bacaw.si,available,24.99,24.99,high,low,5,namesilo,,
 6fa88e99-901e-4837-87c6-5d568d53c78c,metakaolin.si,available,11.18,11.18,high,low,10,dynadot,,
 4ef6ca2e-bc8d-4453-aecd-0064e18ddf30,victoriously.si,available,11.26,11.26,high,low,12,dynadot,,
+563f51c9-0345-485f-addb-b7598cff81d8,profamily.si,available,24.99,24.99,high,low,9,namesilo,,
 780beae3-8528-4b57-8c90-dcd9d4951d82,workstand.si,available,11.26,11.26,high,low,9,dynadot,,
+ed2b5e39-0724-412f-b930-530372182417,rigole.si,available,24.99,24.99,high,low,6,namesilo,,
 8fd4e448-6b79-41b3-96ec-dc52de864830,disguiser.si,available,24.99,24.99,high,low,9,namesilo,,
+b6f092aa-9830-479a-8edf-3c0e73653828,keratinocyte.si,available,24.99,24.99,high,low,12,namesilo,,
 b878373e-b00e-40f6-bebd-18de66a5b08e,prelitter.si,available,24.99,24.99,high,low,9,namesilo,,
+d0f972ad-4aaf-49a4-87fe-79311f524d4d,kerplop.si,available,24.99,24.99,high,low,7,namesilo,,
 cff1cf7e-126b-441b-87c2-6e5c149069d0,eyespot.si,available,12.88,15.48,high,low,7,namecheap,,
 e59e04fe-b048-4771-9641-6506dcda2875,polyphenolic.si,available,11.21,11.21,high,low,12,dynadot,,
+6740accb-03c7-4985-a235-4ffc7e510174,readmittance.si,available,24.99,24.99,high,low,12,namesilo,,
+a8d981a0-2107-403c-ae86-933c44ccc1e6,homoptera.si,available,24.99,24.99,high,low,9,namesilo,,
+7c879daf-717d-44b3-9ff5-4aafd4b920d5,diflunisal.si,available,24.99,24.99,high,low,10,namesilo,,
 41d4e650-5496-4c7e-93cc-c78c70bfe570,papercrafter.si,available,24.99,24.99,high,low,12,namesilo,,
 6c6180bd-7e0a-468d-887e-ee017a2d98d8,whiskeyize.si,available,24.99,24.99,high,low,10,namesilo,,
 fd1f1ab1-e850-4084-95de-31371909d41d,voevoda.si,available,12.88,15.48,high,low,7,namecheap,,
 d8c4b569-19af-49dd-a040-de3daebeaf64,ooc.si,resell,,,high,low,3,Dynadot Inc,27/09/2026 00:00,27/09/2027 00:00
+f44c4b3a-d9f7-4d17-ba5a-c8c18cac62a1,rivalrous.si,available,24.99,24.99,high,low,9,namesilo,,
 c6cf0111-6d60-495e-9f17-32deb810cc42,kitchenette.si,available,24.99,24.99,high,low,11,namesilo,,
 1b5fce53-e35d-4e27-a7be-6433f79fb082,tiddlywinks.si,available,24.99,24.99,high,low,11,namesilo,,
+058992f0-f2f9-4aa5-9bb3-b93028d85353,octoploid.si,available,24.99,24.99,high,low,9,namesilo,,
 1a85aa60-40e7-41fb-9835-5494857bd233,listmaking.si,available,11.18,11.18,high,low,10,dynadot,,
 ace19936-34b6-4658-b1fd-132734ead7fa,auriscope.si,available,11.21,11.21,high,low,9,dynadot,,
+0920cf3f-90b6-4517-b99f-96b29e7a5669,tanking.si,available,11.16,11.16,high,low,7,dynadot,,
 4658690b-e89e-485c-9f6c-9c0e84b6e2f7,pourboire.si,available,12.88,15.48,high,low,9,namecheap,,
+b9fcebb2-d380-4392-aac1-8bd3bf516d5c,zebibit.si,available,12.88,15.48,high,low,7,namecheap,,
+fd1485fa-dd7a-45ae-afc9-8833416c3796,rhomboid.si,available,24.99,24.99,high,low,8,namesilo,,
 4fd4f19c-5d28-41c3-abc5-0c515b29cbc9,deuteranope.si,available,11.18,11.18,high,low,11,dynadot,,
 d5d147a4-e3b6-4c68-a589-6cda22d60340,actionfest.si,available,12.88,15.48,high,low,10,namecheap,,
 3f41c869-b411-42e8-a292-5d7824c1e169,yatta.si,resell,,,high,medium,5,"Spaceship, Inc.",03/10/2026 00:00,03/10/2027 00:00
+60f69bd6-ac20-4be7-b01a-fb0871211821,baffler.si,available,11.16,11.16,high,low,7,dynadot,,
+f91fce45-deac-4391-92d3-2930f4e3b357,purler.si,available,24.99,24.99,high,low,6,namesilo,,
 c3d56174-5f1c-48fd-b050-c6b6743406e2,memaw.si,available,24.99,24.99,high,low,5,namesilo,,
 039cd704-9b63-49d9-8779-02095ad5404f,flashpoint.si,resell,,,high,medium,10,Dynadot Inc,04/06/2026 00:00,04/06/2027 00:00
 7859fb66-a3a2-462b-9e2d-eb123fe3a80b,nasale.si,available,12.88,15.48,high,low,6,namecheap,,
@@ -404,24 +511,35 @@ ce5539ca-2e66-4f74-bd9a-bee6ffdce2d1,unmilitary.si,available,24.99,24.99,medium,
 c7f6eae1-b827-4de0-b775-3241e4643468,appointor.si,available,24.99,24.99,high,low,9,namesilo,,
 9831ffc9-92f1-40a3-9d75-808bc851d6a2,araneophobe.si,available,12.88,15.48,high,low,11,namecheap,,
 c5939dc9-a130-403c-a497-dcd08e408af3,lovemobile.si,available,24.99,24.99,high,low,10,namesilo,,
+c7a0da72-10bc-40f2-8f4e-7c233ddab1a2,fairgoer.si,available,24.99,24.99,high,low,8,namesilo,,
 5146349c-6ffc-4e64-bc0a-a9254da290db,upsadaisy.si,available,24.99,24.99,high,low,9,namesilo,,
 7febd895-f248-422d-9da7-dd3786131f82,asocialise.si,available,24.99,24.99,high,low,10,namesilo,,
 0b67cc00-b522-4934-8022-999e9267acc1,oscillometer.si,available,24.99,24.99,high,low,12,namesilo,,
 8483bc47-df4a-4bb1-a1c8-da1ad3101de0,airbrasive.si,available,12.88,15.48,high,low,10,namecheap,,
+83a0b74d-400b-4b30-b9be-58169ff89bc3,indweller.si,available,24.99,24.99,high,low,9,namesilo,,
 ec79ca76-3b69-40a4-adc4-8daff0c7d5ed,minicar.si,resell,,,high,low,7,"Name.com, Inc.",31/10/2026 00:00,31/10/2027 00:00
 9e7a4450-9488-4dc8-bc3a-e08cc1682c2c,menthene.si,available,11.26,11.26,high,low,8,dynadot,,
 6344641b-46c3-49d1-b2a9-687c613dcb5b,sweetfish.si,available,24.99,24.99,high,low,9,namesilo,,
+a4c63bde-0824-4cfc-858e-5d6d6ec4f914,untrod.si,available,24.99,24.99,medium,low,6,namesilo,,
+c842df82-e1ba-4dc5-812a-d0988133df68,settleable.si,available,12.88,15.48,high,low,10,namecheap,,
+d414e87f-3df9-4395-a25a-6e9d44d561b1,furfural.si,available,12.88,15.48,high,low,8,namecheap,,
 1c441ffd-124b-42ad-96f0-b05173ade147,lentic.si,available,12.88,15.48,high,low,6,namecheap,,
+82ce12ad-5879-4895-811a-081c6825f40e,histiocyte.si,available,24.99,24.99,high,low,10,namesilo,,
+6f43cf70-1d74-4052-a3a2-ba0836106f23,natlang.si,available,12.88,15.48,high,low,7,namecheap,,
 bc39013e-7387-4272-91b0-ad238bd97c32,shaden.si,available,12.88,15.48,high,low,6,namecheap,,
+6b5f14bd-2734-44bb-bf09-1f17f7ef1766,dogpile.si,resell,,,high,low,7,"Spaceship, Inc.",03/11/2026 00:00,03/11/2027 00:00
 337c55c1-fbda-4dc7-8e13-20bb84f7eecc,manned.si,resell,,,high,low,6,OpusDNS GmbH,11/10/2026 00:00,11/10/2027 00:00
 59a2ec48-427b-4c74-8962-f90a3e55dd76,majuscular.si,available,24.99,24.99,medium,low,10,namesilo,,
 b7d7df31-577c-42fe-9c5f-f8e5dc4d02e3,colourman.si,available,11.18,11.18,high,low,10,dynadot,,
+f3220a88-54ef-40ab-951d-88ec7370d9b0,circuiting.si,available,24.99,24.99,high,low,10,namesilo,,
+d5905fd8-f739-4e9d-92e5-6ce488a35a6d,basketing.si,available,24.99,24.99,high,low,9,namesilo,,
 bbb9635a-beca-46b3-9a5b-2e65a592c2ee,pastelle.si,available,24.99,24.99,high,low,8,namesilo,,
 16f43b8c-8be7-4467-b029-09c632b3a904,allottee.si,available,24.99,24.99,high,low,8,namesilo,,
 fbb78a1a-bf3a-40be-a9fa-1a92e4b4fd4f,cakemaker.si,available,12.88,15.48,high,low,9,namecheap,,
 02f1dc9a-9c09-4c0e-93bd-fbc4e8ec8fe4,wisker.si,available,24.99,24.99,high,low,6,namesilo,,
 f31ef45b-aae5-40c6-9e47-5f64d468c96c,pie.si,resell,,,high,low,3,Atom.com Domains LLC,24/06/2024 00:00,24/06/2027 00:00
 e6d5d8be-2c7e-480f-8d34-07bcf76cc62a,chironomus.si,available,24.99,24.99,high,low,10,namesilo,,
+d0159b5e-901b-43e3-af0a-30e272695fb9,philatelic.si,available,24.99,24.99,high,low,10,namesilo,,
 eef089e9-51bc-4a7d-a512-94f0e6294328,tabulation.si,resell,,,high,low,10,Dynadot Inc,21/10/2026 00:00,21/10/2027 00:00
 e42a90f9-92b9-410b-95c9-1a629d2190bf,pinfold.si,available,12.88,15.48,high,low,7,namecheap,,
 942818c2-fe3d-4c4b-bf08-bf7caf71720b,greyback.si,available,11.21,11.21,high,low,8,dynadot,,
@@ -438,15 +556,19 @@ c04a105e-39c4-467f-8eb0-897b96ddac76,picral.si,available,24.99,24.99,high,low,6,
 031e5b39-c597-444d-aa4b-264ff3c73b1a,refetch.si,available,12.88,15.48,high,low,7,namecheap,,
 b6ba574e-7af0-4725-90be-ae1502787c2c,enduringly.si,available,24.99,24.99,high,low,10,namesilo,,
 19f9def2-b5c0-4694-b527-2797ebc76a43,associator.si,available,11.26,11.26,high,low,10,dynadot,,
+bcbe7604-f9a8-466e-a3aa-303406456e32,autoblock.si,available,24.99,24.99,high,low,9,namesilo,,
 2aa841fd-745e-47c3-a89f-7542ab123141,mahonia.si,available,11.21,11.21,high,low,7,dynadot,,
 bf6d69e2-34f2-43a9-8675-b4bee065c542,disilicate.si,available,11.18,11.18,high,low,10,dynadot,,
 fa9a559c-7376-43bb-aa8c-a3db2311bb8a,superprecise.si,available,24.99,24.99,high,low,12,namesilo,,
 fd686766-432b-4b75-8161-180300a2ab53,yummylicious.si,available,24.99,24.99,high,low,12,namesilo,,
+8b435018-1e30-4446-9937-96960929540d,perfunctory.si,available,12.88,15.48,high,low,11,namecheap,,
 6b2c4970-c6e3-4db6-bf1d-76fc9a694b8e,pasque.si,available,24.99,24.99,high,low,6,namesilo,,
 4d701a73-7707-4a6c-96c2-1db5babf1823,ominous.si,resell,,,high,low,7,INWX GmbH,10/06/2026 00:00,10/06/2027 00:00
+e7cb1416-b762-426b-99e1-ad4d9a8354c6,manifestly.si,resell,,,high,low,10,Atom.com Domains LLC,09/11/2026 00:00,09/11/2027 00:00
 2e5771b3-1868-480f-9cc4-262b2eb0f7e4,sparklepire.si,available,24.99,24.99,high,low,11,namesilo,,
 cd75686b-9c55-4444-89cf-2476e4f50e97,liberationist.si,available,12.88,15.48,high,low,13,namecheap,,
 592f2c0c-2ac9-4dc5-8be6-d096b3bfafd2,shuttling.si,available,12.88,15.48,high,low,9,namecheap,,
+36a38542-d755-416d-83eb-9c91ea7c2a8e,protostome.si,available,24.99,24.99,high,low,10,namesilo,,
 ce285857-e563-4d19-b713-054eadad0e61,unitasker.si,available,24.99,24.99,high,low,9,namesilo,,
 d36292c7-aba4-4deb-a13b-f287949efbc4,theobromine.si,available,24.99,24.99,high,low,11,namesilo,,
 387dcbe6-382b-460b-997f-6015fbf3d76b,copperware.si,available,24.99,24.99,high,low,10,namesilo,,
@@ -458,28 +580,36 @@ e0a5d9e8-a6c0-480e-b1c4-eea4e2cd32b1,censoring.si,available,24.99,24.99,high,low
 2b4bea17-c325-456e-b155-762bb98f98e6,canyoneer.si,available,24.99,24.99,high,low,9,namesilo,,
 40b542b9-052e-47bb-9702-0a0d4eac566f,tongueless.si,available,24.99,24.99,medium,low,10,namesilo,,
 bfb3b174-87bb-4db3-9538-26ff12f0aa1b,unionizer.si,available,24.99,24.99,high,low,9,namesilo,,
+1d961ec9-385d-4a7a-8ac2-371cfc908a2d,moonquake.si,available,11.16,11.16,high,low,9,dynadot,,
 a8e7a784-ef70-4e0e-9662-a30a92fbb3dd,positing.si,available,12.88,15.48,high,low,8,namecheap,,
 b6b6f236-4c75-4ea1-9242-a8322cc16b0e,thingumbob.si,available,24.99,24.99,high,low,10,namesilo,,
 e72c4091-4aab-4087-9d6b-b972b6ff8117,desecrate.si,available,12.88,15.48,high,low,9,namecheap,,
 dd2b40ef-b81f-4b1f-8266-79ce11794931,soprillo.si,available,12.88,15.48,high,low,8,namecheap,,
 d5c13d75-2cc7-4ad0-b772-53fac5a9049b,fluidounce.si,available,24.99,24.99,high,low,10,namesilo,,
 ee7b528a-3aa1-4b90-a8e6-ca84a1681c7f,lubbard.si,available,24.99,24.99,high,low,7,namesilo,,
+678d9b0b-001c-485b-9b78-839cae2f42d9,eatage.si,available,24.99,24.99,high,low,6,namesilo,,
 986d5015-d699-48e0-b4ef-b022e1af1d51,wordfinding.si,available,,,high,low,11,,,
+024bb97e-700c-4e16-8909-08700880dc59,somnambule.si,available,12.88,15.48,high,low,10,namecheap,,
 49f737dc-f6d0-4a20-a0bb-2aa87ba60874,records.si,resell,,,high,low,7,AOI d.o.o.,23/10/2024 00:00,23/10/2027 00:00
 a3fae3af-48c8-4c78-aebd-8a51bceba968,bedshare.si,available,24.99,24.99,high,low,8,namesilo,,
 be7cff8c-9f42-4cff-af18-45e986a78e90,laund.si,available,10.79,21.99,high,low,5,godaddy,,
 44c8d538-b7c2-4113-82af-d8fc62d3414d,knobcone.si,available,11.26,11.26,high,low,8,dynadot,,
 a509456d-1e20-4b93-be63-1f93861475b0,marengo.si,resell,,,high,medium,7,Dynadot Inc,02/07/2026 00:00,02/07/2027 00:00
 40f6211a-e24d-451d-92ca-0189c2eb4f14,rhinoceros.si,resell,,,high,low,10,Atom.com Domains LLC,28/06/2026 00:00,28/06/2027 00:00
+9f909a9e-fe3c-49f1-a068-7f51c0473b84,euphemistic.si,available,24.99,24.99,high,low,11,namesilo,,
 0a635810-c786-46f5-b333-7c9d343ad32f,recce.si,resell,,,high,medium,5,OpusDNS GmbH,27/09/2026 00:00,27/09/2027 00:00
 0ee6bd95-86f5-488b-b26c-ae2b4889188d,lulav.si,available,12.88,15.48,high,low,5,namecheap,,
 a15b17ff-69a2-4580-974a-ec6037d53a1f,underrecruit.si,available,12.88,15.48,high,low,12,namecheap,,
+6ed54033-7b98-4c9a-a81a-b5c692ee0a96,monocarp.si,available,12.88,15.48,high,low,8,namecheap,,
 3fbdffb4-c25d-49bb-bdb7-9c7ba5487823,planewave.si,available,24.99,24.99,high,low,10,namesilo,,
+5f0e496b-a71a-4f5c-b888-9ac065ef406c,photoessay.si,available,24.99,24.99,high,low,10,namesilo,,
 19dd7da9-b7dd-4f60-bfd2-7f47d79f4929,microprocessor.si,resell,,,high,low,14,"Spaceship, Inc.",20/09/2026 00:00,20/09/2027 00:00
 f449dd3a-e73a-425f-b82b-608171413051,upbursting.si,available,24.99,24.99,high,low,10,namesilo,,
 3ef8197b-80c1-4288-9542-8a939b572a03,sounded.si,resell,,,high,low,7,Atom.com Domains LLC,11/10/2026 00:00,11/10/2027 00:00
 e186ef6f-80d3-4d08-9db0-c400a6750ed5,factographer.si,available,24.99,24.99,high,low,12,namesilo,,
 ed02247b-77c0-4f1d-9cae-ee564fda93c8,preactivity.si,available,24.99,24.99,high,low,11,namesilo,,
+a986547c-f43f-41ba-806d-be4f79fa1b17,subfolder.si,resell,,,high,low,9,Atom.com Domains LLC,15/10/2026 00:00,15/10/2027 00:00
+af51506d-0577-40f6-88db-07b58faf2d13,missionize.si,available,24.99,24.99,high,low,10,namesilo,,
 d53c75a2-3d30-4c8e-9fd6-a6965819d188,bodyboarder.si,available,12.88,15.48,high,low,11,namecheap,,
 d3feffa1-5a7c-4334-bbc4-054e9f248bf0,creator.si,resell,,,high,high,7,"Spaceship, Inc.",28/12/2017 00:00,28/12/2027 00:00
 684700b2-231a-4222-9b60-c9efb8e364ed,only.si,resell,,,high,low,4,AOI d.o.o.,30/01/2018 00:00,30/01/2028 00:00
@@ -499,17 +629,23 @@ a7d8ef6d-d3c6-40e0-9a5e-f2e39e0c3853,permablock.si,available,24.99,24.99,high,lo
 66450016-71ed-4aa6-8948-1451147d451e,pogonophile.si,available,24.99,24.99,high,low,11,namesilo,,
 9269d861-2e55-4362-a0b2-0144cfa7b730,smur.si,available,24.99,24.99,high,low,4,namesilo,,
 c470d92f-8c7b-4415-8b76-c122c03803fb,merknight.si,available,24.99,24.99,high,low,9,namesilo,,
+e06da06a-5bb8-480e-8ce7-08a90c191798,slipshoe.si,available,12.88,15.48,high,low,8,namecheap,,
 78f2355d-599b-4382-ae45-80d2288df6b3,appley.si,available,24.99,24.99,high,low,6,namesilo,,
 6ad32cfe-dcd2-4e14-84ea-09c6ee27660c,speedboarder.si,available,24.99,24.99,high,low,12,namesilo,,
 73ab21f0-86c4-4530-bd5e-0947acdb2b2f,gayness.si,available,24.99,24.99,high,low,7,namesilo,,
+ecd54bd3-df60-4a00-b0ed-0ebf35dc1a29,oscine.si,available,12.88,15.48,high,low,6,namecheap,,
+2672b187-ccf2-4d33-ae9a-83bc66b91e31,sowbelly.si,available,24.99,24.99,high,low,8,namesilo,,
 fc700a06-708f-4ca0-9d47-75539c127b8c,meshugge.si,available,24.99,24.99,medium,low,8,namesilo,,
 a6e41d65-d8c5-4809-8494-b5f4607b138c,taglia.si,available,24.99,24.99,high,low,6,namesilo,,
 456580a2-cf3c-47af-89e1-aeb7e8f0b874,circumcise.si,available,10.79,21.99,high,low,10,godaddy,,
 bd9eaaca-0517-4a3e-a8d2-f73ab7a9e761,feeling.si,resell,,,high,low,7,Dynadot Inc,04/12/2025 00:00,04/12/2027 00:00
+ae3f2343-f164-4db1-b8f5-d4bcb8cebb8a,filemask.si,available,24.99,24.99,high,low,8,namesilo,,
 41583e5f-e02b-4d04-9410-89ddb3000a72,mocambo.si,available,11.14,11.14,high,low,7,dynadot,,
 27e44bce-26e7-4a81-8acd-2c277bc85262,alphatron.si,available,24.99,24.99,high,low,9,namesilo,,
 176d95b1-82c5-4d83-a164-93a1440d8580,cybertravel.si,available,24.99,24.99,high,low,11,namesilo,,
 07228d80-36f5-482a-b042-e43093f20bce,semidry.si,available,11.18,11.18,high,low,8,dynadot,,
+70c042e4-8dc6-48f2-804a-d195aadf16bd,slumberer.si,available,24.99,24.99,high,low,9,namesilo,,
+3c5ceae7-025b-4a49-a6c4-e94a4a5feb68,wadge.si,available,24.99,24.99,high,low,5,namesilo,,
 b7b98810-645f-40a9-add6-a2ab34b97e5a,bluebunch.si,available,24.99,24.99,high,low,9,namesilo,,
 792ff34d-37d9-4749-b5fe-a70f3a096b82,lineout.si,resell,,,high,low,8,Dynadot Inc,05/10/2026 00:00,05/10/2027 00:00
 d853da34-dbee-47ac-a054-b369b8a5f686,plaintive.si,available,11.14,11.14,high,low,9,dynadot,,
@@ -519,26 +655,34 @@ e99c351d-a268-4c27-93fa-53dd6a4c4583,canavalia.si,available,19.75,16.96,high,low
 5cacfef0-739a-4da0-a09f-acd59167b3a5,manlike.si,resell,,,high,low,7,AOI d.o.o.,03/10/2026 00:00,03/10/2027 00:00
 0166a440-e390-4794-a975-bef35856c240,hakari.si,available,12.88,15.48,high,low,6,namecheap,,
 c77b119b-37c8-47db-9f9f-063587e9c20b,menora.si,available,11.17,11.17,high,low,6,dynadot,,
+341a3577-e030-4e6c-a047-7ae8a813af8a,devisor.si,available,19.66,16.88,high,low,7,porkbun,,
 e7d8d483-d773-4375-91dd-5e38b7fc58cf,speakingly.si,available,24.99,24.99,high,low,10,namesilo,,
 7fe9daaf-4537-4716-99b8-89deece10522,littlun.si,available,11.28,11.28,high,low,7,dynadot,,
 a6155a29-2f9f-450d-b21c-558d989ae033,funness.si,available,24.99,24.99,high,low,7,namesilo,,
 b4d1af98-b5f0-4867-aa92-e775675d69cf,edater.si,available,24.99,24.99,high,low,7,namesilo,,
 c4aaa05f-5f14-4640-b06c-c7aea06ed95a,flouse.si,available,24.99,24.99,high,low,6,namesilo,,
+9e70674d-870b-4ea4-927d-e05b0cd04cab,exanthem.si,available,24.99,24.99,high,low,8,namesilo,,
 b5c4856c-6628-4ceb-953f-015d92143805,ylide.si,available,12.88,15.48,high,low,5,namecheap,,
 cfa1d270-5c6f-41c6-ae16-f5aaeae784a1,excrescent.si,available,12.88,15.48,medium,low,10,namecheap,,
 7a9993d4-66c4-4df0-818f-dc72a71395aa,credit.si,resell,,,high,medium,6,AOI d.o.o.,02/11/2021 00:00,02/11/2027 00:00
+d59a8de7-d150-45b0-8137-7ff8aa4d0c07,sauropoda.si,available,12.88,15.48,high,low,9,namecheap,,
+f49dd52f-66d6-4fc7-95c8-1f94f7cbc373,prostrate.si,resell,,,high,low,9,"Spaceship, Inc.",09/10/2026 00:00,09/10/2027 00:00
 6ce21570-0659-46ea-82d3-115cbddf06b4,rendre.si,available,12.88,15.48,high,low,6,namecheap,,
+344fdaab-8028-453d-b5e0-250b8fb04955,amylate.si,available,11.16,11.16,high,low,7,dynadot,,
 5ed5a94e-4bbd-4479-b62b-e8271e7cab3e,modernistic.si,available,11.17,11.17,high,low,11,dynadot,,
 fdf5d9c8-e740-4670-b20a-b01870d78e32,layflat.si,available,24.99,24.99,high,low,7,namesilo,,
 0f8b2bc0-5cab-4bb1-84c5-1bd3406115e4,hair.si,resell,,,high,low,4,AOI d.o.o.,01/08/2024 00:00,01/08/2027 00:00
 b4dc8e23-f881-41f2-8f39-0623057bf1d3,shucking.si,available,11.17,11.17,high,low,8,dynadot,,
+caa89e35-043c-4447-8c7c-9dc725eabeb6,sphecidae.si,available,24.99,24.99,high,low,9,namesilo,,
 5650d6ea-c536-4410-bd75-375356b2c323,anthrafuran.si,available,11.14,11.14,high,low,11,dynadot,,
 77870e7b-ae81-4760-8784-a76425234e77,mendicant.si,available,24.99,24.99,high,low,9,namesilo,,
 e17a3446-74b9-453a-aa31-22e3f50ffb90,wryness.si,available,24.99,24.99,high,low,7,namesilo,,
+b8f461bd-0c3f-4c6a-a616-072f7694e82e,oxblood.si,resell,,,high,low,7,Dynadot Inc,10/10/2026 00:00,10/10/2027 00:00
 6de1e531-c027-47db-8a90-314dc1f58d46,preachy.si,resell,,,high,low,7,"Spaceship, Inc.",03/11/2026 00:00,03/11/2027 00:00
 dbc76d3c-29d6-49cc-a5a1-ea51f5135e76,milkaholic.si,available,24.99,24.99,high,low,10,namesilo,,
 ca4fb55b-f63d-469c-b65b-4394ea575b7c,showhome.si,available,19.66,16.88,high,low,9,porkbun,,
 19c1e87b-fbfb-4c8b-b8ad-f47daeafe6a7,sinologist.si,available,24.99,24.99,high,low,10,namesilo,,
+50702709-9bc0-4ec3-be64-4fd233f33d18,suscitate.si,available,24.99,24.99,high,low,9,namesilo,,
 66443b33-aee3-4f64-9b16-e6cdd0fad495,glaire.si,available,12.88,15.48,high,low,6,namecheap,,
 d6b797d8-e392-4946-b907-eb451be9b1be,stannate.si,available,24.99,24.99,high,low,8,namesilo,,
 408d0d46-0625-454c-a08a-5c09411d7223,centigramme.si,available,19.82,17.02,high,low,11,porkbun,,
@@ -553,6 +697,7 @@ cfe45aa8-7efe-4a2f-a60f-82e676eab401,microvan.si,available,19.7,16.92,high,low,8
 55821eb8-9179-4d6e-96e5-2cedced72e92,humblesome.si,available,11.14,11.14,high,low,10,dynadot,,
 90900c42-f68c-49e3-b7da-356f9163261d,castlewright.si,available,11.18,11.18,high,low,12,dynadot,,
 7f0e7923-d0e0-4cf4-85c5-71e4aec4ab0a,stepmommy.si,available,24.99,24.99,high,low,9,namesilo,,
+6e3c4482-4d09-47bb-82c5-3f2cc4ceee79,squeamish.si,available,11.16,11.16,high,low,9,dynadot,,
 4a649e9c-0455-4684-8c2f-46ba841dbf4e,woodenware.si,available,24.99,24.99,high,low,10,namesilo,,
 db8660b7-85e8-4d9e-a421-9f7e68b1d4ff,angiotonin.si,available,24.99,24.99,high,low,10,namesilo,,
 8a8afd42-3255-4e71-8673-02f23544d431,scanno.si,available,24.99,24.99,high,low,6,namesilo,,
@@ -568,6 +713,7 @@ c106d8cc-0ec4-42db-964a-6f7e1d380c45,diascopy.si,available,19.7,16.92,high,low,8
 d0c61d74-a6bd-4344-af75-87d93cc2c9ac,outrigger.si,resell,,,high,low,9,HOSTING CONCEPTS B.V.,04/10/2026 00:00,04/10/2027 00:00
 5ad589ae-3974-44b5-b59d-205e4b4014a4,fourpeat.si,available,11.26,11.26,high,low,9,dynadot,,
 b77a97db-c8ea-47f6-87f3-ee9572f56327,fivepence.si,available,24.99,24.99,high,low,9,namesilo,,
+9d3cdf6b-c4fe-41ef-a3cb-aa48134385a9,vulturine.si,available,24.99,24.99,medium,low,9,namesilo,,
 35a378c1-2860-4a33-b4f9-78175cc6ed25,diplon.si,available,11.18,11.18,high,low,6,dynadot,,
 3662872e-6fb5-4ae8-9f41-6febdd4d1cbb,kebele.si,available,24.99,24.99,high,low,6,namesilo,,
 91946696-fa6e-455a-b0f1-81c9344c0950,dammer.si,available,24.99,24.99,high,low,6,namesilo,,
@@ -575,22 +721,29 @@ b77a97db-c8ea-47f6-87f3-ee9572f56327,fivepence.si,available,24.99,24.99,high,low
 ec038b54-72ea-4e73-9b67-dff00700746c,leathercraft.si,resell,,,high,low,12,"Spaceship, Inc.",11/10/2026 00:00,11/10/2027 00:00
 791c2cbd-10f5-4981-9ada-c30213eff301,stemware.si,available,24.99,24.99,high,low,8,namesilo,,
 b07dcfb3-77ac-4c66-a6c6-8784f00d3516,operatorship.si,available,12.88,15.48,high,low,12,namecheap,,
+f3d5d3cd-f0a8-425e-bf75-3dee53fd03cd,chalcid.si,available,24.99,24.99,high,low,7,namesilo,,
 af2d2e21-80a2-4306-b0de-ee19d8ee2bd6,epilogise.si,available,24.99,24.99,high,low,9,namesilo,,
+b7f39648-4746-4977-b569-c8e12387cfea,oxynitride.si,available,24.99,24.99,high,low,10,namesilo,,
 f65a7e3e-450b-4b5f-bf09-9cde1ca538f9,scatterplot.si,available,24.99,24.99,high,low,12,namesilo,,
 9fbbc5a1-680c-4f34-8a89-9c4fbf253b07,refactorise.si,available,24.99,24.99,high,low,11,namesilo,,
 f5f7b2ee-1f6d-412a-9cb3-9650bf124ce1,factfile.si,available,24.99,24.99,high,low,8,namesilo,,
 3ec0874a-a1da-4462-9722-d1fae716aa88,skidder.si,available,24.99,24.99,high,low,7,namesilo,,
+d6bd86db-da42-4a3e-9c32-d067aa004f42,proroguing.si,available,24.99,24.99,high,low,10,namesilo,,
 ec8599d5-b537-481c-8d7e-d7eba55d9dc4,cognise.si,resell,,,high,low,7,REALTIME REGISTER B.V.,01/10/2026 00:00,01/10/2027 00:00
+1b3a9bf8-4265-4c05-bc26-ef4ddc4c8d13,epicanthus.si,available,24.99,24.99,high,low,10,namesilo,,
 432d7025-b3f1-458d-a549-03e291fb5240,knock.si,resell,,,high,low,5,HOSTING CONCEPTS B.V.,12/07/2024 00:00,12/07/2027 00:00
 2a3b4790-3bc4-4eb2-8b85-72a2252f1cd6,ouster.si,resell,,,high,low,6,HOSTING CONCEPTS B.V.,30/05/2026 00:00,30/05/2027 00:00
+e0c1a950-62af-47c7-8e05-3eadee63c9fe,visarga.si,available,12.88,15.48,high,low,7,namecheap,,
 9e5eef0c-cf26-423a-acc5-22c8e0b44538,minihamburger.si,available,11.14,11.14,high,low,13,dynadot,,
 8aaa0c76-9e2f-4fae-b6f9-b9f733180d50,yottajoule.si,available,11.26,11.26,high,low,10,dynadot,,
 3405f081-a157-404d-b307-7ca983d53f39,bargainee.si,available,19.7,16.92,high,low,9,porkbun,,
 b3ae4780-53e5-449c-8609-5ea6ed0dc702,scissortail.si,available,11.26,11.26,high,low,11,dynadot,,
 581edc1b-cba1-45c5-bbb0-da9dfb0d71dc,vorticella.si,available,11.21,11.21,high,low,10,dynadot,,
+0c236278-4b7c-4291-800c-727bdb13fc4b,roiling.si,available,24.99,24.99,high,low,7,namesilo,,
 a1fd19ed-4f57-433b-8d5b-80714a167c1a,popsmith.si,available,11.26,11.26,high,low,8,dynadot,,
 544c2b54-0ed6-446a-884e-b53bae902324,childmind.si,available,24.99,24.99,high,low,9,namesilo,,
 5ecb7577-bc88-49b0-bc74-7481c5edbd73,phototube.si,available,11.17,11.17,high,low,9,dynadot,,
+85c6f1ee-f1e0-41f2-a37c-7ffcd84295fc,olivegrower.si,available,24.99,24.99,high,low,11,namesilo,,
 a109cd77-def0-4562-8fc9-5ae5eac3f8ca,cab.si,resell,,,high,low,3,AOI d.o.o.,09/05/2026 00:00,09/05/2028 00:00
 cd26946c-d92b-4bb9-8024-de065b6e2414,nonasthmatic.si,available,11.17,11.17,high,low,12,dynadot,,
 b82f0ca9-7a47-40e2-89b2-6138327f5290,lachrymal.si,available,24.99,24.99,high,low,9,namesilo,,
@@ -601,19 +754,27 @@ d702fa0b-d284-45ef-9f3a-7bac04007730,northwards.si,available,24.99,24.99,high,lo
 12b702b5-1714-4112-b271-66a0d2438509,brotula.si,available,12.88,15.48,high,low,7,namecheap,,
 df48b9a1-7d67-43d5-9026-4ad4945b580a,supputate.si,available,11.17,11.17,high,low,9,dynadot,,
 620772a2-0a0e-4889-b567-e6682bc35105,fusain.si,available,24.99,24.99,high,low,6,namesilo,,
+3a4720c7-82a3-4d78-8831-5350a117ed38,paediatric.si,resell,,,high,low,10,Dynadot Inc,05/10/2026 00:00,05/10/2027 00:00
 2afecc79-e04c-4111-b8e8-c3fe78a19aaa,unparished.si,available,24.99,24.99,high,low,10,namesilo,,
 a84cfc02-4b61-42a1-aae1-52377e559de5,affixedness.si,available,24.99,24.99,high,low,11,namesilo,,
+9bed6d6c-aba8-4f51-b8ed-3a67b932c66e,barfish.si,available,24.99,24.99,high,low,7,namesilo,,
 ba2f97a1-b366-4325-ad06-fd138a24bc8c,cornrow.si,available,24.99,24.99,high,low,7,namesilo,,
 8f28284f-ded2-4a1b-a36c-aedd910d40ec,inglorious.si,available,24.99,24.99,high,low,10,namesilo,,
+124b0fbc-ba02-41cc-bb44-484543a0ff9f,fustanella.si,available,24.99,24.99,high,low,10,namesilo,,
 5cc60782-a727-497f-9081-93075da0726c,quicklime.si,available,24.99,24.99,high,low,9,namesilo,,
 cbd2cc85-efe5-465f-ba9f-ca5bd7bc76d9,bookpress.si,available,24.99,24.99,high,low,9,namesilo,,
 e2405051-1a5c-47ba-bd8d-22d06488f4a5,nihilistic.si,available,24.99,24.99,high,low,10,namesilo,,
 ec757617-9be5-4e28-9004-b61caf03610b,toison.si,available,24.99,24.99,high,low,6,namesilo,,
 cd493096-9f44-4e3c-bea5-180afaea6e41,aching.si,available,24.99,24.99,high,low,6,namesilo,,
+692a351a-b566-4d67-9f26-ce7e1d05c74e,marlstone.si,available,11.16,11.16,high,low,9,dynadot,,
 a914d297-e6e7-4f1c-a1e8-6b08bc69a325,unionised.si,available,24.99,24.99,high,low,9,namesilo,,
+6e46aa43-bd62-4aed-9e0a-d7bc16ac2738,blackbutt.si,available,24.99,24.99,high,low,9,namesilo,,
 ca1aee8c-3be6-47b8-b956-9ec6222d6865,multisave.si,available,24.99,24.99,high,low,9,namesilo,,
 ef05ad2e-0c00-4906-8d87-f97be515ca90,dominie.si,available,24.99,24.99,high,low,7,namesilo,,
+a9cddc92-0d64-41a4-8f4e-0af6bee699a9,arthropathy.si,available,12.88,15.48,high,low,11,namecheap,,
 489b61ea-dbb8-4433-8a05-a46960853252,favouritize.si,available,19.66,16.88,high,low,11,porkbun,,
+41bc2d10-ccee-409f-998f-162e1aa65de5,desaturase.si,available,24.99,24.99,high,low,10,namesilo,,
+35ce20cd-683e-4fd8-9458-8d25d9d45d60,purposer.si,available,24.99,24.99,high,low,8,namesilo,,
 c22ec340-b084-4c82-b6f1-aae82a35e4e6,fodmap.si,available,11.18,11.18,high,low,6,dynadot,,
 294c9a2b-0d6c-4f00-acbf-820756a73e20,glycosylase.si,available,24.99,24.99,high,low,11,namesilo,,
 54f53751-3043-4f7d-8539-ce5438aed9a9,zheng.si,resell,,,high,medium,5,HOSTING CONCEPTS B.V.,28/09/2026 00:00,28/09/2027 00:00
@@ -629,24 +790,34 @@ d5faa165-38b9-49f8-87eb-fe1a86d8f775,unbraced.si,available,24.99,24.99,high,low,
 09b94ff6-e104-4f36-914f-6e21254af75a,fluidics.si,resell,,,high,low,8,Dynadot Inc,26/09/2026 00:00,26/09/2027 00:00
 98c20e66-acc3-4551-930e-86f80e56bb85,heavenful.si,available,24.99,24.99,high,low,9,namesilo,,
 e00db439-0455-429e-80b8-18bdb9807d2a,acaridae.si,available,24.99,24.99,high,low,8,namesilo,,
+3708e0ce-69dc-4623-a1c3-a234d84d3cb4,embossment.si,available,24.99,24.99,high,low,10,namesilo,,
 61e5c7a0-2028-449d-8231-d476306e36c4,regrading.si,available,19.85,17.04,high,low,9,porkbun,,
 a778bab4-5e05-452d-a451-49d1137da404,glose.si,available,11.17,11.17,high,low,5,dynadot,,
+6769ff7e-2592-4463-a7e8-089aea2b167e,spiritful.si,available,11.16,11.16,high,low,9,dynadot,,
+3456d366-df80-4f79-a5f2-31f2a40dc7c0,bredren.si,available,24.99,24.99,high,low,7,namesilo,,
+8c35dad1-5823-4b6d-9342-23150e81f905,sinophile.si,available,11.16,11.16,high,low,9,dynadot,,
+08379474-ee9d-4420-9fa2-1e464ee4fd12,micronation.si,available,24.99,24.99,high,low,11,namesilo,,
 49f6e8ac-b941-421a-8a08-3cd624886614,archdruid.si,available,24.99,24.99,high,low,9,namesilo,,
 d58c0492-60a5-42ab-be0a-866d585d1f9a,noncyclic.si,available,24.99,24.99,medium,low,9,namesilo,,
 ab1f2fe4-b162-4c5a-8b8c-000d1bd02d15,stitchery.si,available,24.99,24.99,high,low,9,namesilo,,
+c755f6c8-53eb-4e4b-8cc4-ba9cd3254cf5,heroick.si,available,24.99,24.99,high,low,7,namesilo,,
 db6a66bb-40d6-45a0-bfab-32214f5b9058,coachmate.si,available,12.88,15.48,high,low,9,namecheap,,
 3c6658c5-2821-4f0a-8b0d-13d059c9f237,promisingly.si,available,24.99,24.99,high,low,11,namesilo,,
 fca1ba38-d1ba-4f39-a472-a926a5005b46,airbath.si,available,24.99,24.99,high,low,7,namesilo,,
+4178f2ed-9b2d-4295-909a-a9661aec58c5,pyrrol.si,available,24.99,24.99,high,low,6,namesilo,,
 c2ac0aa2-c89e-4ecc-bf7e-31c3a53589bf,great.si,resell,,,high,low,5,Dynadot Inc,11/09/2020 00:00,11/09/2031 00:00
 b246e591-41a3-4a1a-baaf-7e77a324ca93,misconstrue.si,available,11.21,11.21,high,low,11,dynadot,,
+64a95de2-92b1-440e-a2e1-a91c0950cbce,centrosphere.si,available,24.99,24.99,high,low,12,namesilo,,
 98d8dd45-f652-4f21-8d71-40d132ec05bd,secrets.si,resell,,,high,low,7,AVANT.SI d.o.o.,18/09/2025 00:00,18/09/2027 00:00
 67f6f2e7-b618-404f-8597-8334aaf6fb6c,hostile.si,resell,,,high,medium,7,Dynadot Inc,24/08/2026 00:00,24/08/2027 00:00
 0e1e9507-6313-4313-9c0f-0aead90d9acb,deshell.si,available,12.88,15.48,high,low,7,namecheap,,
 12577618-cd0e-4dda-836c-c078c8c05126,heterokaryon.si,available,24.99,24.99,high,low,12,namesilo,,
+0e845a2e-d0e1-4cc1-94af-acbeaccebce5,polistine.si,available,24.99,24.99,high,low,9,namesilo,,
 58264883-5663-4538-a987-2ea2aa7eff11,capering.si,available,24.99,24.99,high,low,8,namesilo,,
 becac775-f73d-47b7-acfe-588f547956c6,comicverse.si,available,12.88,15.48,high,low,10,namecheap,,
 18474c34-6286-4d6a-9159-428297eb0494,motility.si,resell,,,high,low,8,Dynadot Inc,03/10/2026 00:00,03/10/2027 00:00
 c89c372b-c520-4645-88bd-0186dd2f98b5,psychoeffect.si,available,24.99,24.99,high,low,12,namesilo,,
+6eaf6590-0c75-4e22-8ac9-250e77c6ae0b,coccolith.si,available,24.99,24.99,high,low,9,namesilo,,
 1d29eb46-b266-47f0-8fe2-22abc651991e,outswarm.si,available,11.18,11.18,high,low,8,dynadot,,
 66c562d9-54ef-4ce3-89ae-c913ddc0f07d,smeared.si,available,11.21,11.21,medium,low,7,dynadot,,
 89bced7d-a7fe-4db6-99d1-50d520278cda,visiphone.si,available,24.99,24.99,high,low,9,namesilo,,
@@ -665,21 +836,29 @@ cc2b864d-3bbf-4015-8a1d-61aa17590599,potage.si,available,24.99,24.99,high,low,6,
 b18109c0-a5d2-4f30-b9b2-4cf131e40ccc,euphemism.si,available,24.99,24.99,high,low,9,namesilo,,
 84221838-890e-4594-9154-a048f3327931,whimsigothic.si,available,24.99,24.99,high,low,12,namesilo,,
 8172e16c-7b31-469a-afbb-1797cd1b9e81,muckle.si,available,24.99,24.99,high,low,6,namesilo,,
+8ce71d75-b10b-4276-9b57-474ed4d880ad,nosiness.si,available,24.99,24.99,high,low,8,namesilo,,
 6741b4cb-75e3-4083-b5cf-e1879c4cb6c2,thousands.si,resell,,,high,low,9,Dynadot Inc,26/09/2026 00:00,26/09/2027 00:00
 b4d4b1a5-ff75-4747-a063-05142188613d,sacramentum.si,available,24.99,24.99,high,low,11,namesilo,,
 92055bbe-8562-4e90-9a9f-1854d5d6fb78,canid.si,resell,,,high,low,5,OpusDNS GmbH,10/10/2026 00:00,10/10/2027 00:00
 bb40c34b-5ef2-4553-a5ea-2b6aff02ad77,hunting.si,resell,,,high,low,7,Dynadot Inc,04/10/2025 00:00,04/10/2027 00:00
+bc80b451-f428-4477-9ab1-d7779ed5f46f,autoxidize.si,available,24.99,24.99,high,low,10,namesilo,,
 e3dbbd01-c2fc-4319-9783-945dad2fc9e3,philodendron.si,available,24.99,24.99,high,low,12,namesilo,,
 c70c0756-5f72-4b99-a024-e9f791988842,salons.si,resell,,,high,low,6,OpusDNS GmbH,02/10/2026 00:00,02/10/2027 00:00
 da2ea363-7f43-4254-89b3-314372e58513,marguerita.si,available,24.99,24.99,high,low,10,namesilo,,
+a42d7cc4-f7e0-401b-bf3b-98d1a3123689,phenocryst.si,available,24.99,24.99,high,low,10,namesilo,,
+359a2532-f5c8-4b4a-add5-b6680729abe6,chugging.si,available,12.88,15.48,high,low,8,namecheap,,
 e038f63b-d2c1-475d-bfc9-95550826be55,subspecialty.si,available,24.99,24.99,high,low,12,namesilo,,
 73419fec-28a5-4226-8a27-d8193936a031,touman.si,available,12.88,15.48,high,low,6,namecheap,,
 a0e1f916-b5d8-485e-843a-a5d27749d846,dayjamas.si,available,24.99,24.99,high,low,8,namesilo,,
 bfa7d891-a1e1-4ca5-a8d5-594b01bb9c2b,coown.si,resell,,,high,low,6,GoDaddy.com LLC,07/11/2026 00:00,07/11/2027 00:00
 5a8e8cdc-adfa-4615-9c16-b870656e2fc4,scampi.si,resell,,,high,low,6,"Spaceship, Inc.",07/10/2026 00:00,07/10/2027 00:00
+39582c36-9d32-4077-899d-8822e1cc5abb,wonk.si,resell,,,high,low,4,"Spaceship, Inc.",25/09/2026 00:00,25/09/2027 00:00
+eb1cf6de-4463-4bc3-9fd9-9a846bdc8e38,prefatory.si,available,24.99,24.99,high,low,9,namesilo,,
+bd27c668-4793-46ad-b720-15102c4c569b,reduct.si,resell,,,high,low,6,Atom.com Domains LLC,01/10/2026 00:00,01/10/2027 00:00
 c64567b3-0a05-42db-82dd-92daeb847401,carabinieri.si,available,24.99,24.99,high,low,11,namesilo,,
 23fd5b9f-c00b-401d-99ea-a1a399042367,cyberspeak.si,available,24.99,24.99,high,low,10,namesilo,,
 6450b2a2-69d8-406b-a1a2-93106194ef26,troncmaster.si,available,12.88,15.48,high,low,11,namecheap,,
+66e02ee4-c024-47e6-9819-375ba73ec54a,coontie.si,available,12.88,15.48,high,low,7,namecheap,,
 563e2742-1087-4c8c-b006-df89e41a8c09,geison.si,available,24.99,24.99,high,low,6,namesilo,,
 1029c162-ebfd-425e-ae09-0aa838c9a660,whiskery.si,available,11.28,11.28,high,low,8,dynadot,,
 ca3e71fe-3e9b-4174-80b9-828d3d41e026,earthmoving.si,available,24.99,24.99,high,low,12,namesilo,,
@@ -699,21 +878,27 @@ c613f0fc-8b3e-457c-91e0-2f422a4e1727,laciniate.si,available,24.99,24.99,high,low
 7658a9c1-fab4-4b0b-b70b-e7aa87f6cd03,turbodrill.si,available,11.21,11.21,high,low,10,dynadot,,
 dcee5ec8-dcab-4a86-a846-d49b2b048880,cyberholic.si,available,11.18,11.18,high,low,10,dynadot,,
 a88e5afb-c9b0-488b-a61e-a22a57f6e0f5,plastochrone.si,available,24.99,24.99,high,low,12,namesilo,,
+0b58ccdd-c227-467c-b17f-4061f0925544,drms.si,available,24.99,24.99,high,low,4,namesilo,,
 7e321cde-afe4-48e1-b2d3-cf01b4c60b7a,organometal.si,available,11.17,11.17,high,low,11,dynadot,,
 36b80d0c-c71d-426e-a5ad-859256b8e8f2,kingmake.si,available,24.99,24.99,high,low,8,namesilo,,
 66f60ba9-b4fa-4813-a2e9-0a7fec2c2fd3,diacritize.si,available,24.99,24.99,high,low,10,namesilo,,
 2ccf8596-7b9f-49e1-a3fc-cbeed2930d28,turdidae.si,available,24.99,24.99,high,low,8,namesilo,,
 44e9c877-fa0c-4467-925a-17c58e4586c7,cared.si,resell,,,high,low,5,"Spaceship, Inc.",03/10/2026 00:00,03/10/2027 00:00
 3e1a3ffe-bb32-4ea4-99cd-f9d57c218e38,reflation.si,resell,,,high,low,9,"Spaceship, Inc.",08/10/2026 00:00,08/10/2027 00:00
+355b53b9-54c0-43ac-8ec9-b5f0430de81a,myrobalan.si,available,11.16,11.16,high,low,9,dynadot,,
 bdcf8b93-23fb-4e50-988e-9bf71f25f914,instance.si,resell,,,high,low,8,AOI d.o.o.,28/06/2024 00:00,28/06/2028 00:00
 58cdeefe-6ed4-49a3-af29-4de21066b2c4,malvales.si,available,11.21,11.21,high,low,8,dynadot,,
 4692debd-72cf-4e5b-be9d-b35f460ec7c8,pedofeature.si,available,11.14,11.14,high,low,11,dynadot,,
 fb22adb4-d13b-41b8-a14a-87cf00f8e609,subliming.si,resell,,,high,low,9,"Spaceship, Inc.",30/09/2026 00:00,30/09/2027 00:00
 4b987933-9268-41e6-9a6d-cf48ccacaf40,outinvent.si,available,11.18,11.18,high,low,9,dynadot,,
 66fdfd8d-6228-45a5-9d43-e01cdf94aeb7,scorpaena.si,available,12.88,15.48,high,low,9,namecheap,,
+0691e9f5-c1d2-42ea-9951-d50042321b78,permeative.si,available,11.16,11.16,high,low,10,dynadot,,
 2383cec5-d2a8-41af-a5b5-48e6585777a0,ensample.si,available,24.99,24.99,high,low,8,namesilo,,
+37f3e9e8-8385-4b6d-b130-9ea4d1c3eb12,coarsening.si,available,24.99,24.99,high,low,10,namesilo,,
+970388ef-e0a0-4de7-b2e4-6041542add56,suya.si,resell,,,high,low,4,Dynadot Inc,08/10/2026 00:00,08/10/2027 00:00
 43900a67-c500-4c36-ad1e-84fd16bb625c,microwatt.si,available,24.99,24.99,high,low,10,namesilo,,
 6a00747d-06a4-4023-a067-6a6986f5ecb8,deserialize.si,available,24.99,24.99,high,low,11,namesilo,,
+8c9e2e2a-b761-4071-949f-b9c3a9db18d4,accouple.si,available,19.66,16.88,high,low,8,porkbun,,
 d9a78399-af8d-4f7c-95dc-a7cd23a935d0,expropriate.si,available,11.21,11.21,high,low,11,dynadot,,
 1466ce1d-7a19-47d4-b2b7-77b25fe085c4,coverture.si,available,24.99,24.99,high,low,9,namesilo,,
 d084dec4-db56-4526-9154-03c30f355416,cakelike.si,available,12.88,15.48,high,low,8,namecheap,,
@@ -734,12 +919,16 @@ b7ca3690-f577-4ff2-89d9-f519ab221be8,ayeeko.si,available,24.99,24.99,high,low,6,
 eb29186c-ea32-4662-829a-97267ffc7546,venodilator.si,available,11.14,11.14,high,low,11,dynadot,,
 aef1953e-4377-46b4-b8c7-ce2aa9204eaf,with.si,resell,,,high,medium,4,AOI d.o.o.,23/07/2025 00:00,23/07/2027 00:00
 477b034d-5f4a-43c9-a0a2-70206497dc7d,essentialize.si,available,24.99,24.99,high,low,12,namesilo,,
+34afe15e-4eea-49d6-bb1e-96ce7b2f5cdd,acenaphthene.si,available,12.88,15.48,high,low,12,namecheap,,
 5d299c22-a373-4a18-9c13-55f0fbaa24bc,alphabetized.si,available,24.99,24.99,high,low,12,namesilo,,
 1b1336bc-2ee7-4a0e-bd2a-380daf254f16,ofloxacin.si,available,24.99,24.99,high,low,9,namesilo,,
+7d3d129a-8dd9-4f30-a746-f6991d28ff03,tetter.si,available,12.88,15.48,high,low,6,namecheap,,
 247ee6bd-5fa5-498c-a070-a3ca660b7919,megabuck.si,available,11.17,11.17,high,low,8,dynadot,,
 bd7cfdc9-95ca-478f-91ed-f5db7a7b5085,vinylite.si,available,11.28,11.28,high,low,8,dynadot,,
 c06cec8b-8c84-4587-bf3a-a3adc744f508,kitling.si,available,12.88,15.48,high,low,7,namecheap,,
 1fe3b631-9a78-443c-bbae-3a33a3538e79,fooder.si,available,12.88,15.48,high,low,6,namecheap,,
+5c9f8736-efee-448d-bf9f-b7dc0173b8ce,headcover.si,available,12.88,15.48,high,low,9,namecheap,,
+52d98fde-6481-4f3a-951e-96a34818f2fe,assimilative.si,available,24.99,24.99,high,low,12,namesilo,,
 72a96992-a6dc-4ea9-ad63-3a45814db034,superalkali.si,available,24.99,24.99,high,low,11,namesilo,,
 9e68dbb1-ee3d-4ea7-995c-f34f402d3442,archabbey.si,available,12.88,15.48,high,low,9,namecheap,,
 2f10c10d-255c-458f-accc-b6768bc3a187,backsight.si,available,24.99,24.99,high,low,9,namesilo,,
@@ -747,11 +936,14 @@ c06cec8b-8c84-4587-bf3a-a3adc744f508,kitling.si,available,12.88,15.48,high,low,7
 a007aea2-1fcc-441b-948a-e667eb40decf,openwork.si,resell,,,high,medium,8,Dynadot Inc,17/05/2026 00:00,17/05/2027 00:00
 5b1c5a8f-0e19-4302-8e6a-6b47f59e3212,charcoalise.si,available,19.85,17.04,high,low,11,porkbun,,
 faa0b530-de89-4282-9d81-42bda9e034d9,gigot.si,available,11.21,11.21,high,low,5,dynadot,,
+b99e813a-97e4-4016-97a7-3964ab0df599,subprocedure.si,available,11.16,11.16,high,low,12,dynadot,,
 fc9f2eae-959c-4958-994d-9776169e0377,outwrestle.si,available,24.99,24.99,high,low,10,namesilo,,
 8fb38aa8-68a9-4a19-9566-53dd032c8cac,gruiform.si,available,11.14,11.14,high,low,8,dynadot,,
 8c96d41d-32ea-4c46-8207-b0bb34faf6f5,lamented.si,available,24.99,24.99,high,low,8,namesilo,,
 30e7b57a-d8f2-4da3-9287-6e3f7e64c915,mickery.si,available,24.99,24.99,high,low,7,namesilo,,
 98a9f07d-a74c-4d60-aa4d-b54f98c4a3cf,passel.si,available,24.99,24.99,high,low,6,namesilo,,
+94bb368e-5a8e-48dd-8e67-461e2fbc9334,restump.si,available,12.88,15.48,high,low,7,namecheap,,
+ea138071-6cf6-4bd9-93c8-2eeb68070cd4,overskirt.si,available,11.16,11.16,high,low,9,dynadot,,
 a0f16c45-fc1d-4d18-ac9d-e7edaea185e8,sleeperette.si,available,12.88,15.48,high,low,11,namecheap,,
 3c531c35-c613-4558-bc81-0bd871d8fbbf,tartufo.si,resell,,,high,low,7,"Webtasy, d.o.o.",01/10/2026 00:00,01/10/2027 00:00
 f4addf7a-cbf9-4654-8ad7-59fba21b9efc,saberbill.si,available,24.99,24.99,high,low,9,namesilo,,
@@ -774,12 +966,18 @@ c5f04f22-fbe3-4f62-875c-57750c8442ff,brickscape.si,available,11.14,11.14,high,lo
 bfc8708b-4907-4bef-b7c7-52fdf8a83312,geocode.si,resell,,,high,medium,7,OpusDNS GmbH,01/10/2026 00:00,01/10/2027 00:00
 2b98d988-48a6-437f-9df1-2d8eb9f589de,undazzled.si,available,24.99,24.99,high,low,9,namesilo,,
 9cba9d8e-f70e-4675-a5bb-88460077d539,silvering.si,available,24.99,24.99,high,low,9,namesilo,,
+f7c6487e-0bb5-41a0-97ec-1eda80a910ef,nelfinavir.si,available,11.16,11.16,high,low,10,dynadot,,
+df2755e1-e90d-417f-872e-8f798e6ad870,respectably.si,available,12.88,15.48,high,low,11,namecheap,,
 96e76081-9e41-4712-9b46-fffafeb010e0,corporation.si,resell,,,high,medium,11,AOI d.o.o.,15/10/2024 00:00,15/10/2027 00:00
+68da5ab6-53d0-4e97-a2d7-d03566d9095f,aechmea.si,available,12.88,15.48,high,low,7,namecheap,,
 aa69331c-9b3d-4d00-bb6c-afb9271bbe74,spouting.si,available,24.99,24.99,high,low,8,namesilo,,
 8db177d7-2d20-4d0c-a939-c3dcec46eb33,myoimaging.si,available,24.99,24.99,high,low,10,namesilo,,
 3e8d027a-70ad-4399-a908-84faf249f60e,bisexy.si,available,11.14,11.14,high,low,6,dynadot,,
 1023ac5b-ab22-46f7-8ee5-1580a80aa5aa,damosell.si,available,24.99,24.99,high,low,8,namesilo,,
+b56d7d24-2a82-4c4f-85eb-33aed417054f,appreciatory.si,available,11.16,11.16,high,low,12,dynadot,,
+d20a63ff-4ab8-41bc-aeb3-cb876d48b915,herball.si,available,24.99,24.99,high,low,7,namesilo,,
 5b9163c5-268a-441b-8dbb-9bb44ace74e9,immotile.si,available,12.88,15.48,medium,low,8,namecheap,,
+cd4a12f6-260c-4b6b-870d-dcb9dbb19977,billpayer.si,available,24.99,24.99,high,low,9,namesilo,,
 7f662493-fbbe-4f1c-9066-2a584b18ddd0,picrotoxin.si,available,12.88,15.48,high,low,10,namecheap,,
 baa24cae-d20c-4ced-aaae-665a8bc54542,olfactorily.si,available,24.99,24.99,medium,low,11,namesilo,,
 767b593d-e8ce-4c5b-b73f-7d79a3564de2,arsenate.si,available,12.88,15.48,high,low,8,namecheap,,
@@ -788,214 +986,16 @@ d9b7a071-f1a7-466a-8485-6a8e85f6bfc2,crony.si,resell,,,high,low,5,"Spaceship, In
 8ebbed91-c320-46c2-a148-b577d982e429,coinventor.si,available,24.99,24.99,high,low,10,namesilo,,
 03835df4-f96f-4cad-8500-88be6746594a,cordgrass.si,available,24.99,24.99,high,low,9,namesilo,,
 f0548043-7ee9-4da5-b3c5-e634e8b0dacc,sanitizer.si,resell,,,high,low,9,Dynadot Inc,02/10/2026 00:00,02/10/2027 00:00
+f554b84f-44f0-44d2-a8dd-532a0bb76750,diwani.si,available,24.99,24.99,high,low,6,namesilo,,
 d223821e-7e26-4410-9090-1cb7e67b9231,stranding.si,available,24.99,24.99,high,low,9,namesilo,,
+f91a0090-8dc3-4b97-9a1e-df09ffaccf0f,dwarflike.si,available,24.99,24.99,high,low,9,namesilo,,
 eb527033-e918-4fe1-b780-d4bee01d2969,gloriette.si,available,24.99,24.99,high,low,9,namesilo,,
+33f1af09-1e63-4b91-910e-dee79f11b4d1,quern.si,resell,,,high,low,5,Dynadot Inc,03/10/2026 00:00,03/10/2027 00:00
 cfa2303f-3c11-4dca-96fc-a474430fa3a4,butyrophenones.si,available,11.14,11.14,low,low,14,dynadot,,
+6c464472-dcf0-4c32-81e1-9c09fa3ae968,softroader.si,available,24.99,24.99,high,low,10,namesilo,,
 3ca4bc62-1fba-46cd-9db7-08c37fde58fe,lipophilic.si,available,12.88,15.48,high,low,10,namecheap,,
 8751cea5-00bb-42eb-9802-98baa7a62237,spryness.si,available,12.88,15.48,high,low,8,namecheap,,
 c8b3b4be-6ec7-4df4-82e8-b1f5881f91dc,ria.si,resell,,,high,medium,3,AOI d.o.o.,12/03/2026 00:00,12/03/2028 00:00
 a77300fb-316f-4aeb-8997-1be9e8373776,pastorale.si,available,12.88,15.48,high,low,9,namecheap,,
 04419060-c3b7-49b6-a2f1-50e9ad4044e4,formline.si,available,24.99,24.99,high,low,8,namesilo,,
 cd8c6c08-fecd-4114-ab98-6f369561acd0,nonuple.si,available,11.16,11.16,medium,low,7,dynadot,,
-824ee4fa-5341-4ed8-9e78-7a9b3c551176,languorous.si,available,12.88,15.48,high,low,10,namecheap,,
-27b4020a-858b-4dbb-9ec9-f9869840e485,waterer.si,available,12.88,15.48,high,low,7,namecheap,,
-3ae593ed-d3b3-410d-b48c-ac7885756a31,weldment.si,available,12.88,15.48,high,low,8,namecheap,,
-61b6a769-0fbc-4e4c-9b52-29e429820ecd,nonemergency.si,available,24.99,24.99,high,low,12,namesilo,,
-29add96b-cb93-4b44-84bd-1f7803aac787,cinematize.si,available,24.99,24.99,high,low,10,namesilo,,
-328dd419-fdf3-4766-8fa9-9f2e398c3830,holiweek.si,available,12.88,15.48,high,low,8,namecheap,,
-c666861b-636c-40ba-a644-a85b08dca151,doxxer.si,available,24.99,24.99,high,low,6,namesilo,,
-16401e26-a910-412d-8d56-ad9ffda7423c,rearrested.si,available,24.99,24.99,medium,low,10,namesilo,,
-bc2e3686-ba73-43a0-891e-0bcbfca8ed87,forwardness.si,available,24.99,24.99,high,low,11,namesilo,,
-d95033ae-1a3f-47ce-889b-7b6cc66d76eb,biostimulant.si,available,24.99,24.99,high,low,12,namesilo,,
-19a130ba-f24b-4c83-aed3-f33698db04f4,estrangement.si,available,24.99,24.99,high,low,12,namesilo,,
-a53572e4-e2f3-4ffb-9383-7d3704d9e7c4,accourt.si,available,11.21,11.21,high,low,7,dynadot,,
-09d5c75d-2e71-46c2-9629-0c30f4db0ed6,underdrawing.si,available,12.88,15.48,high,low,12,namecheap,,
-79aff655-1964-401c-9a6b-6d6bfc954327,mummery.si,available,24.99,24.99,high,low,7,namesilo,,
-918c04fa-9a76-40b8-90c3-b8e0fd5f563b,spinet.si,resell,,,high,low,6,"Spaceship, Inc.",18/10/2026 00:00,18/10/2027 00:00
-b1dfc8aa-14ca-4ffa-ab4c-b61d93884548,salamandra.si,resell,,,high,low,10,Dynadot Inc,05/10/2026 00:00,05/10/2027 00:00
-fdf2df0f-88e9-4209-a4a5-477c2e94c82b,recutting.si,available,19.85,17.04,high,low,9,porkbun,,
-b9525c52-acb0-42b5-b9e7-efc44150d2c5,overcolored.si,available,24.99,24.99,high,low,11,namesilo,,
-a6dccd1b-0f97-4e32-8d7e-10315d09ea19,heartworthy.si,available,24.99,24.99,high,low,11,namesilo,,
-1e777ac3-ea33-425e-9f7e-82f636274801,charged.si,resell,,,high,low,7,Dynadot Inc,07/11/2025 00:00,07/11/2027 00:00
-50dd2c0c-77fb-4eba-8a30-e38eb7d0454f,videobomb.si,available,24.99,24.99,high,low,9,namesilo,,
-8b3ab93e-af03-4190-a100-fac16563d6ef,liturgism.si,available,24.99,24.99,high,low,9,namesilo,,
-30adc085-6f51-4599-b6c9-3a3bf2d4cb56,disinfest.si,available,10.79,21.99,high,low,9,godaddy,,
-ac8d9e95-b336-4d06-96f0-58c4c41e6d2d,regret.si,resell,,,high,low,6,INWX GmbH,10/06/2026 00:00,10/06/2027 00:00
-3a9fe3b3-dd3a-4667-8f9e-999d17cbe729,reward.si,resell,,,high,low,6,Atom.com Domains LLC,25/07/2025 00:00,25/07/2027 00:00
-37d5686a-d747-4fdc-b9b4-7e7f1cf77d44,submatrix.si,available,24.99,24.99,high,low,9,namesilo,,
-55c1abd3-10d3-40cb-b655-9f5a49e14fe5,lepay.si,available,10.79,21.99,high,low,5,godaddy,,
-e28b83dd-c509-47b2-b5dc-d89c5786bc24,reionization.si,available,24.99,24.99,high,low,12,namesilo,,
-46473b41-c96e-4fa2-99b5-57ed93fec2d3,playful.si,resell,,,high,medium,7,INWX GmbH,22/11/2024 00:00,22/11/2027 00:00
-ddfaff76-cfb3-47f4-b486-73776cce7835,peachlet.si,available,24.99,24.99,high,low,8,namesilo,,
-01e71d7d-2ee8-4744-b2ac-d8f794ed5ce7,scaphoid.si,available,24.99,24.99,medium,low,8,namesilo,,
-47db3b6f-fb4f-4e0a-90ff-73215736d6f7,postmistress.si,available,24.99,24.99,high,low,12,namesilo,,
-70fa3967-15e6-42ae-aeb9-3e3cf64004d2,numeronym.si,available,24.99,24.99,high,low,9,namesilo,,
-64aa367a-bf04-400e-8681-a2397206f94a,subadviser.si,available,24.99,24.99,high,low,10,namesilo,,
-f7774bdd-48ff-4f91-85ed-cc2858274319,rlo.si,resell,,,high,low,3,Dynadot Inc,27/09/2026 00:00,27/09/2027 00:00
-6903a451-b720-41e1-b3a9-8d83f4b43c24,dooputty.si,available,12.88,15.48,high,low,8,namecheap,,
-38d4d250-c7cc-4eee-8798-7d1f9702a3d6,lolr.si,available,24.99,24.99,high,low,4,namesilo,,
-adca91f8-f90e-419c-8ea2-479072be76e4,miration.si,available,24.99,24.99,high,low,8,namesilo,,
-0bd2e8f4-1d3f-4aeb-8b89-45119149e3e9,conditions.si,resell,,,high,low,10,Atom.com Domains LLC,27/09/2026 00:00,27/09/2027 00:00
-ccd165ea-45ae-49b6-bd34-2b97811061e6,cyberbanking.si,available,12.88,15.48,high,low,12,namecheap,,
-1d2f23de-da1c-472f-a606-7c5b6cf4fa62,classicalon.si,available,24.99,24.99,high,low,11,namesilo,,
-a50f1c70-f955-456e-8739-7179b9c419de,nasopharynx.si,available,12.88,15.48,high,low,11,namecheap,,
-69006e94-0a01-44f3-b925-34c680900aa8,enjoying.si,resell,,,high,low,8,"Spaceship, Inc.",02/10/2026 00:00,02/10/2027 00:00
-fc81e227-8a15-49d9-91e8-ba88a5882e7f,indoleamide.si,available,24.99,24.99,high,low,11,namesilo,,
-887f6b69-bd7b-470b-a4ea-d7581039a941,milkie.si,available,12.88,15.48,high,low,6,namecheap,,
-332d5a02-c0ec-4ba8-8be2-17a0bb3670e6,vantbrass.si,available,24.99,24.99,high,low,9,namesilo,,
-a440f8df-4db2-4325-ba99-d1180ace44dd,laboured.si,available,11.17,11.17,high,low,8,dynadot,,
-a299ead3-f2cc-4a4c-a09e-b1c86574fda1,clubfist.si,available,24.99,24.99,high,low,8,namesilo,,
-478ca7a5-f8af-476b-99ef-497c3a6d844b,bounderish.si,available,24.99,24.99,medium,low,10,namesilo,,
-a6fdd8c0-53b1-46ea-8e52-5b18a219118d,durative.si,available,11.18,11.18,high,low,8,dynadot,,
-03f2b464-71c0-4375-99b9-3455c9fec870,nonnomadic.si,available,24.99,24.99,medium,low,10,namesilo,,
-cce2a353-46c8-4d98-bca6-33b748efa6f1,mucolytic.si,available,11.26,11.26,high,low,9,dynadot,,
-c61c2bb1-4c00-4413-8d7d-4980e25610ec,formatize.si,available,24.99,24.99,high,low,9,namesilo,,
-9882d915-da0e-4db1-8111-b45dd239943f,vespula.si,available,24.99,24.99,high,low,7,namesilo,,
-c075ec43-25b8-4319-9c28-4542768c4582,indult.si,available,12.88,15.48,high,low,6,namecheap,,
-092e2ae6-3096-4c51-a6bd-b36614276791,sayler.si,available,24.99,24.99,high,low,6,namesilo,,
-c60ceb37-b03d-415d-99bc-4e6b4d95f343,realgar.si,available,12.88,15.48,high,low,7,namecheap,,
-1f9e5bc3-0d46-48ff-92d4-a6c93397b818,dicoumarol.si,available,12.88,15.48,high,low,10,namecheap,,
-2ff041e3-b877-48f3-87cc-1139746b385e,subassembler.si,available,24.99,24.99,high,low,12,namesilo,,
-3878e3cd-b012-4488-8e72-19c0d6631a88,wuffler.si,available,24.99,24.99,high,low,7,namesilo,,
-8f536a2d-cf30-4911-84da-34a346217912,someday.si,resell,,,high,medium,7,INWX GmbH,23/11/2024 00:00,23/11/2027 00:00
-d3eab716-5fa2-4fd0-b309-279cd6d76909,utilitarian.si,resell,,,high,low,11,Dynadot Inc,13/10/2026 00:00,13/10/2027 00:00
-7d5f999c-a179-4c0c-bdeb-0371822505a5,bourgeoning.si,available,19.75,16.96,high,low,11,porkbun,,
-e8b08f82-a8c5-4d02-95d6-4550b030cdc3,greaseless.si,available,11.17,11.17,high,low,10,dynadot,,
-61b32ac7-35de-4c83-a015-821e10375f81,gleek.si,available,24.99,24.99,high,low,5,namesilo,,
-b2015b39-bf71-4895-bec8-a866ba660af6,erase.si,resell,,,high,medium,5,AOI d.o.o.,03/10/2024 00:00,03/10/2027 00:00
-183e61be-3a0b-4d4d-816c-296eeb88772f,avaunce.si,available,24.99,24.99,high,low,7,namesilo,,
-9d5ef8ce-3bd5-4336-a0d8-7ff217549b68,sides.si,resell,,,high,low,5,Dynadot Inc,25/09/2026 00:00,25/09/2027 00:00
-99327ddf-cc31-43a3-a899-0229f970e646,methylindole.si,available,11.14,11.14,high,low,12,dynadot,,
-0fea4e21-a180-4d9d-87c6-a92203e6adaf,tetrarchy.si,available,11.21,11.21,high,low,9,dynadot,,
-06dbd56c-112b-4b9e-8daa-ee15bcdbe401,saithe.si,available,24.99,24.99,high,low,6,namesilo,,
-90714286-3d2f-44e8-9ff0-3168de622167,shahzada.si,available,24.99,24.99,high,low,8,namesilo,,
-3719dbca-bb5b-4ad4-8321-6cee9f597802,samaras.si,available,10.79,21.99,high,low,7,godaddy,,
-60fc1b78-75a6-444c-993c-e4116d8193b9,stock.si,resell,,,high,medium,5,GoDaddy.com LLC,07/07/2024 00:00,07/07/2031 00:00
-7a454d28-0ce0-4dfd-baaf-7e2a1ee911ce,outburst.si,resell,,,high,low,8,Dynadot Inc,03/10/2026 00:00,03/10/2027 00:00
-b9ddc5ec-4ee0-4647-a047-0e24c32f6424,pepaw.si,available,24.99,24.99,high,low,5,namesilo,,
-727c45d6-3a54-47f7-a573-cb224c8fe6fe,punsaree.si,available,24.99,24.99,high,low,8,namesilo,,
-1feaacfb-7179-4244-999a-ef4ac2d2bac3,lasiurus.si,available,12.88,15.48,high,low,8,namecheap,,
-5258bcd5-fb4f-4ffe-92c4-00585bd3056c,propension.si,available,12.88,15.48,high,low,10,namecheap,,
-c1f59584-b4af-4dfd-b88c-c93a036d50af,courageously.si,available,24.99,24.99,high,low,12,namesilo,,
-0d561311-e954-4d77-a47f-9851d3815fa4,dullahan.si,available,24.99,24.99,high,low,8,namesilo,,
-aa8d6665-1d8d-4dc5-a5cf-23cebc6ec877,cyanopropyl.si,available,19.85,17.04,high,low,11,porkbun,,
-08dabbc1-3334-498d-9bc4-5b421a4e7b4b,autogamy.si,available,11.18,11.18,high,low,8,dynadot,,
-145effaf-ffa2-479d-8bf3-8752f6cd5d55,reportages.si,available,11.26,11.26,medium,low,10,dynadot,,
-50ef5929-bf5f-467f-9c00-5a467c3bc66c,talliate.si,available,24.99,24.99,high,low,8,namesilo,,
-fa4bd582-b62e-4483-80d1-11014933a859,reedist.si,available,19.75,16.96,high,low,7,porkbun,,
-0383718e-3290-4403-b9b9-c9670a77136b,livableness.si,available,11.21,11.21,high,low,11,dynadot,,
-54666107-ee81-41cb-b3a4-3aa343f6bf2e,nett.si,resell,,,high,medium,4,"Spaceship, Inc.",04/11/2026 00:00,04/11/2027 00:00
-841a4d48-dbc2-4374-ae67-199714b001e8,middlings.si,available,12.88,15.48,high,low,9,namecheap,,
-af0e02eb-c78f-47ee-a918-92c9ac7087be,izaar.si,available,24.99,24.99,high,low,5,namesilo,,
-2efd48a0-b97a-40ae-b539-5fb23ac5d149,nyc.si,resell,,,high,medium,3,AOI d.o.o.,28/11/2016 00:00,28/11/2027 00:00
-f9f6dd18-37a4-457c-92b8-0d0d6eef273b,kaizo.si,resell,,,high,medium,5,Atom.com Domains LLC,09/10/2026 00:00,09/10/2027 00:00
-5ca2e0be-4a10-461e-80a7-6d08c99b8262,denturist.si,available,24.99,24.99,high,low,9,namesilo,,
-03800f15-96a6-4dbe-a5ef-9b739c2f6fe9,proestrus.si,available,11.16,11.16,high,low,9,dynadot,,
-56431249-9c54-4d0b-a2d1-c42d6b02b948,wingstroke.si,available,11.21,11.21,high,low,10,dynadot,,
-1052b695-6d63-4b5e-a314-8ef8fc4050db,translocant.si,available,24.99,24.99,high,low,11,namesilo,,
-98cfae34-93c0-472b-9e19-25c1997118cf,trocha.si,available,24.99,24.99,high,low,6,namesilo,,
-083aaea5-2ac4-4008-ad2f-16770dd1ce12,hairlessness.si,available,12.88,15.48,high,low,12,namecheap,,
-cb2b22ae-38e3-415f-915f-513c25271975,cottonade.si,available,12.88,15.48,high,low,9,namecheap,,
-502e5a3c-131b-4730-a6a7-f137615b7c74,swanskin.si,available,24.99,24.99,high,low,8,namesilo,,
-58439eb9-3e68-4c4a-ba92-4b353ec75b49,cinnamyl.si,available,24.99,24.99,high,low,8,namesilo,,
-f3be7350-d31d-4ec8-8a21-91287c005b86,serrate.si,available,24.99,24.99,high,low,7,namesilo,,
-95bdb09e-9a11-47cb-8533-7f5ec6123b18,amidate.si,available,24.99,24.99,high,low,7,namesilo,,
-f6402ad0-b11c-47a0-b0ec-2109ad062e28,ausform.si,available,24.99,24.99,high,low,7,namesilo,,
-c7b2bd80-25ef-4760-ac5a-060e076efd21,dustcloth.si,available,24.99,24.99,high,low,9,namesilo,,
-05057e3f-186a-4a31-acb5-2d7f400f4836,embarcadero.si,available,12.88,15.48,high,low,11,namecheap,,
-c7c58145-9897-41c5-8213-03aceb677a03,khedmatgar.si,available,24.99,24.99,high,low,10,namesilo,,
-847c0be9-032c-4672-a0ac-4da22114de19,sidestall.si,available,12.88,15.48,high,low,9,namecheap,,
-3e91ceb8-2d4a-4019-9946-0d02bae03464,ochrobactin.si,available,24.99,24.99,high,low,11,namesilo,,
-9ab7f6c0-96c8-41fa-87dd-7eca356971d7,swcnt.si,available,24.99,24.99,high,low,5,namesilo,,
-e0e4d0a5-60f7-4b77-8468-3692d6eae72b,hydrolase.si,available,24.99,24.99,high,low,9,namesilo,,
-b51e33ad-9ac5-436c-afca-24215e46e9b3,zoominar.si,available,12.88,15.48,high,low,8,namecheap,,
-1c9781f3-24ad-4a03-b023-b5360df404dd,aerotherapy.si,available,12.88,15.48,high,low,11,namecheap,,
-f3bdaa47-4ec0-4476-ac33-66ba787609d4,spellcasting.si,available,24.99,24.99,high,low,12,namesilo,,
-6e8286ba-73f3-4280-aef3-72b1c6788464,philomel.si,available,11.21,11.21,high,low,8,dynadot,,
-146ad496-66aa-4972-939a-27f3f2164b48,blanked.si,available,24.99,24.99,high,low,7,namesilo,,
-734b9788-82a2-4354-88d0-aee612b465b6,interspace.si,resell,,,high,medium,10,INWX GmbH,26/09/2026 00:00,26/09/2027 00:00
-5ff27c5c-ed99-4b7d-9f80-65f228057bd7,isthmectomy.si,available,24.99,24.99,high,low,11,namesilo,,
-b9903227-1903-435a-ac50-735daf924bb0,enflurane.si,available,24.99,24.99,high,low,9,namesilo,,
-cc00b6ec-198c-4e7c-aa79-97077dbfa4d6,nudibranch.si,available,24.99,24.99,high,low,10,namesilo,,
-57a83cf1-e469-4f3e-b3da-3762d8628998,cateran.si,available,19.7,16.92,high,low,7,porkbun,,
-027ce74f-d057-4485-aa49-f0104b6dda59,dropped.si,resell,,,high,low,7,INWX GmbH,23/11/2024 00:00,23/11/2027 00:00
-f8bfc691-30e3-4ae3-895e-93ef028bd56d,tsarevna.si,available,24.99,24.99,high,low,8,namesilo,,
-f2d3d4b6-bb3b-48e0-9aee-389604121cff,biscuity.si,available,11.21,11.21,high,low,8,dynadot,,
-1689649e-583e-418f-8b50-ee49d3ff9d5d,einvitation.si,available,24.99,24.99,high,low,12,namesilo,,
-0336f698-d28c-4ef6-90fe-7b41bc5282bb,resolder.si,available,24.99,24.99,high,low,8,namesilo,,
-db8bbe97-41f6-4b6c-ad0d-0a9030d02d2b,faithfully.si,resell,,,high,low,10,"Spaceship, Inc.",09/10/2026 00:00,09/10/2027 00:00
-665b8f54-e5f7-46b3-9e71-98efb84c6260,airview.si,resell,,,high,low,7,Atom.com Domains LLC,31/10/2026 00:00,31/10/2027 00:00
-55abc4b2-d613-4c7c-a371-3242b7110e53,seismometer.si,available,11.26,11.26,high,low,11,dynadot,,
-ea1ab037-7d44-495b-9b4d-1acb675d4e39,burlesk.si,available,24.99,24.99,high,low,7,namesilo,,
-a00ecde0-c5ef-472a-9692-a2a730124c6a,phweep.si,available,12.88,15.48,high,low,6,namecheap,,
-dfd05ced-9b0e-4dba-9746-d7543629465f,snouted.si,available,11.26,11.26,high,low,7,dynadot,,
-ce128355-657d-4788-a5aa-9e67876136b0,stachys.si,available,24.99,24.99,high,low,7,namesilo,,
-a2056b0f-7806-498a-a2d6-7dc8572adccc,haco.si,resell,,,high,low,4,Dynadot Inc,04/10/2026 00:00,04/10/2027 00:00
-22f5a74b-0095-4e53-a693-1a108b2f1ca2,attract.si,resell,,,high,low,7,Dynadot Inc,05/12/2025 00:00,05/12/2027 00:00
-dde132aa-6544-4175-ad5d-bdd7db6e65c4,halfsphere.si,available,11.18,11.18,medium,low,11,dynadot,,
-e1cc06ab-fd9e-4aba-92ec-bc0c7e7aaa90,absolutely.si,resell,,,high,low,10,Dynadot Inc,04/06/2026 00:00,04/06/2027 00:00
-0681aad2-9306-4ff9-add3-214fd5535d9f,turnout.si,resell,,,high,low,8,OpusDNS GmbH,02/10/2026 00:00,02/10/2027 00:00
-34a296d5-1921-4908-8938-ac2bcbdc8c45,fefnicute.si,available,24.99,24.99,high,low,9,namesilo,,
-1f01c3fb-c5a2-4c3e-986a-dc780a6b8e24,huevo.si,available,24.99,24.99,high,low,5,namesilo,,
-6ae46305-73ac-4a63-94d9-cb7229940363,basilic.si,available,11.17,11.17,high,low,7,dynadot,,
-5079a00f-c83c-4d4c-94f4-26b3a408e42d,mourn.si,resell,,,high,low,5,OpusDNS GmbH,06/10/2026 00:00,06/10/2027 00:00
-8951b185-13fa-451e-befb-b1fb0212aa55,sammo.si,available,24.99,24.99,high,low,5,namesilo,,
-fb2e9da2-e16e-4e9a-94b6-c81cf6309521,caravaneer.si,available,12.88,15.48,high,low,10,namecheap,,
-362ab3fe-6e76-4e20-8bc4-e98ae5919180,unwrapper.si,available,24.99,24.99,high,low,9,namesilo,,
-3fa808a3-e521-4904-9d13-8b5f9e15f97f,oldbie.si,available,12.88,15.48,high,low,6,namecheap,,
-b1095192-7af8-43a6-830c-2681bea7cf92,canticle.si,resell,,,high,low,8,Dynadot Inc,03/10/2026 00:00,03/10/2027 00:00
-729ef3cc-9edd-49f1-87d7-2e7a7065d86e,comarca.si,available,24.99,24.99,high,low,7,namesilo,,
-ccb1aed2-2910-4d38-91ab-145af08f3f1f,ecoanxiety.si,available,24.99,24.99,high,low,10,namesilo,,
-66aa30dc-5d50-49aa-867f-b3365183516b,constitution.si,resell,,,high,medium,12,INWX GmbH,28/10/2024 00:00,28/10/2027 00:00
-6a27f146-a9c6-424c-9bf1-dcb1620d61de,prephase.si,available,12.88,15.48,high,low,8,namecheap,,
-a922b3d2-94b8-4516-92ca-7a44a1f6f1c7,devotedness.si,available,24.99,24.99,high,low,11,namesilo,,
-059819c0-de59-4658-907c-f3de09fa6ba1,monocarpic.si,available,24.99,24.99,high,low,10,namesilo,,
-a0f27773-9bfb-455b-a33b-28099587b533,subnetwork.si,resell,,,high,low,10,Dynadot Inc,24/10/2026 00:00,24/10/2027 00:00
-9295f9af-8e82-4738-8d08-0f4a59e25205,macer.si,resell,,,high,low,5,SAFEBRANDS SAS,21/10/2026 00:00,21/10/2027 00:00
-8afb668e-7f09-474d-a126-5dbf17189d03,tat.si,resell,,,high,medium,3,AOI d.o.o.,21/07/2026 00:00,21/07/2027 00:00
-cba4e518-b4e6-4e50-93f7-abf032647f5b,daycoach.si,available,12.88,15.48,high,low,8,namecheap,,
-56bb1c72-17ff-46f9-bef2-83bf26acec43,capstan.si,resell,,,high,medium,7,"Spaceship, Inc.",03/10/2026 00:00,03/10/2027 00:00
-9c7b6f9d-02d7-44a9-ba2c-67365bd4bd9b,debilitate.si,available,12.88,15.48,high,low,10,namecheap,,
-6830fd0c-97ba-42d0-ae4e-a3899a95d61c,churi.si,available,11.14,11.14,high,low,5,dynadot,,
-7e2eb43b-47c6-4ccb-937a-b43b69d1d1eb,bioactuation.si,available,24.99,24.99,high,low,12,namesilo,,
-e847c983-33fb-4055-a992-a9c6c63ac185,secovirus.si,available,24.99,24.99,high,low,9,namesilo,,
-4780fe70-8711-4ba0-88b4-cff0c28cc832,peripeteia.si,available,24.99,24.99,high,low,10,namesilo,,
-cd908b04-d09e-4c73-a407-1566597b0ece,subprinciple.si,available,12.88,15.48,high,low,12,namecheap,,
-9464e1d7-252a-4a96-ada1-d619e1fa5c56,balker.si,available,24.99,24.99,medium,low,6,namesilo,,
-6c0ee396-7b2f-4d4a-ba43-b104f6248c37,trialing.si,available,12.88,15.48,high,low,8,namecheap,,
-e4ef89f0-2e0d-4799-8808-f3ecb6a49974,subbrand.si,available,24.99,24.99,high,low,8,namesilo,,
-7a2851d1-9a88-4b00-801b-522a8ff6e072,passkey.si,resell,,,high,medium,7,AOI d.o.o.,21/04/2024 00:00,21/04/2028 00:00
-994f15ce-cc45-4f42-9069-0b44ab24d691,cubistic.si,available,12.88,15.48,high,low,8,namecheap,,
-d5972a35-c54d-4c69-bdf7-671097d844b2,incisiform.si,available,12.88,15.48,high,low,10,namecheap,,
-a3fadc9f-5292-4e08-9b7d-a0f9dc4e8e3d,homolysis.si,available,24.99,24.99,high,low,9,namesilo,,
-51b18071-7937-4216-a8f3-92861aa2cdc3,tremie.si,available,24.99,24.99,high,low,6,namesilo,,
-3af36690-efa9-4746-921a-a4ef0f7866cc,victualler.si,available,12.88,15.48,high,low,10,namecheap,,
-023b167e-55dc-473f-8571-4c4daad7867f,vaccinide.si,available,24.99,24.99,high,low,9,namesilo,,
-c9e71fb5-f0f2-41ad-86f0-70d1be8c37d7,keyguard.si,resell,,,high,low,8,"Spaceship, Inc.",14/10/2026 00:00,14/10/2027 00:00
-ba9c835c-f152-44ad-9fe9-678a03ada234,shoewear.si,available,12.88,15.48,high,low,8,namecheap,,
-3cdc024e-fbc8-442e-962c-f52f63c74e6f,dicynodont.si,available,24.99,24.99,high,low,10,namesilo,,
-b7b6bc1e-5a1a-48ef-9562-416860be54ce,metagamer.si,available,24.99,24.99,high,low,9,namesilo,,
-2aa09f46-f2b8-4774-a7fc-56b3f7c92508,tarm.si,available,11.17,11.17,high,low,4,dynadot,,
-328c230e-e4f5-49ed-95b5-1d88a2a3069e,paunch.si,available,24.99,24.99,high,low,6,namesilo,,
-1613ae5d-9f7e-4249-a731-10759db0c32b,coxie.si,available,11.14,11.14,high,low,5,dynadot,,
-356b44ba-e883-4115-a9ce-75508e25b24b,cutesome.si,available,24.99,24.99,high,low,8,namesilo,,
-13dd68fb-ac87-4250-93fa-d8ebf7ac3884,subcone.si,available,12.88,15.48,high,low,7,namecheap,,
-71ae57d5-aa7d-45c3-aecc-4d3591f42495,demagogue.si,resell,,,high,low,9,Dynadot Inc,03/10/2026 00:00,03/10/2027 00:00
-a1bef2e8-6c54-4d8e-bd71-55fb5648f2fd,northmost.si,available,24.99,24.99,high,low,9,namesilo,,
-85d65e87-f7b0-40b7-b310-fb78be436ed5,concerned.si,resell,,,high,low,9,REALTIME REGISTER B.V.,05/10/2026 00:00,05/10/2027 00:00
-af84e082-9856-407c-9c0e-dc9a9faa43e6,penetrameter.si,available,24.99,24.99,high,low,12,namesilo,,
-b63ca1c4-db2e-4045-aa6c-d8f17cfdc410,reposed.si,available,12.88,15.48,high,low,7,namecheap,,
-559a1644-05a8-45b1-bc44-603b59fc2f16,glammy.si,resell,,,high,low,6,AVANT.SI d.o.o.,03/08/2022 00:00,03/08/2027 00:00
-fffa05e9-f64c-418d-8760-6ee9037785de,orthophoto.si,available,24.99,24.99,high,low,10,namesilo,,
-537ad10d-27bd-4585-9e99-0697b0489212,umpirer.si,available,24.99,24.99,high,low,7,namesilo,,
-4f4f3c50-b800-4966-9805-02b9884fa304,tyto.si,resell,,,high,medium,4,INWX GmbH,01/10/2026 00:00,01/10/2027 00:00
-0927479a-d803-4568-9b85-4c1d0e600617,frolicking.si,available,24.99,24.99,high,low,10,namesilo,,
-971820d8-4bca-4a72-af81-bcc5d7953d7d,supercarrier.si,resell,,,high,low,12,"Spaceship, Inc.",11/10/2026 00:00,11/10/2027 00:00
-9ab88660-70e1-4cab-bae9-3199decb805f,washhouse.si,available,12.88,15.48,high,low,9,namecheap,,
-ac3f7a38-551a-4852-b95d-b417275fd84f,candelilla.si,available,24.99,24.99,high,low,10,namesilo,,
-87f7ba7f-a738-46f3-a664-8f55d63cba77,reposer.si,available,24.99,24.99,high,low,7,namesilo,,
-c0da6cd1-7a68-4b59-902e-b9e49346f9cc,cullender.si,available,24.99,24.99,high,low,9,namesilo,,
-35848b55-1623-4940-93ef-498d8d7b109f,displaced.si,available,24.99,24.99,high,low,9,namesilo,,
-99db1c06-5f8f-4572-907f-73e555dfa2b9,rebeginning.si,available,24.99,24.99,high,low,11,namesilo,,
-3901d29a-12bf-48b8-aa2a-0c79979fdb70,icmr.si,available,24.99,24.99,high,low,4,namesilo,,
-3483940d-60ad-40ab-b181-d2d0b64f9f82,earth.si,resell,,,high,low,5,AOI d.o.o.,03/05/2021 00:00,03/05/2028 00:00
