@@ -4,8 +4,8 @@ title: "One-word .si domains"
 type: dataset
 authors:
   - name: "Unique.domains"
-version: "2026-12-09"
-date-released: "2026-12-09"
+version: "2026-12-10"
+date-released: "2026-12-10"
 url: "https://unique.domains/tld/si"
 repository-code: "https://github.com/UniqueDomains/si-oneword-domains"
 license: CC-BY-4.0
