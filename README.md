@@ -1,14 +1,14 @@
-# 31,860 Available One-Word .si Domains
+# 35,112 Available One-Word .si Domains
 
-31,860 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 363 .si sales in the last 12 months, median $3,988.
+35,112 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 364 .si sales in the last 12 months, median $3,988.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 31,860 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (7,977 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (56,178 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
+**[See all 35,112 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
 
 **How many one-word .si domains are still available?**
 
-31,860 of the 41,034 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+35,112 of the 45,140 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .si domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $10.79, and renews at $21.99.
 
 **What do .si domains sell for?**
 
-363 .si sales in the last 12 months, median $3,988.
+364 .si sales in the last 12 months, median $3,988.
 
 ## Download
 
@@ -50,10 +50,10 @@ The first 20 names of the file in alphabetical order.
 | acalypha.si     | available | $12.88         | $15.48        | low    | 8      |
 | acanthurus.si   | available | $11.19         | $11.19        | low    | 10     |
 | acariosis.si    | available | $12.88         | $15.48        | low    | 9      |
+| accomplisht.si  | available | $11.22         | $11.22        | low    | 11     |
 | accurise.si     | available | $24.99         | $24.99        | low    | 8      |
 | acetaldol.si    | available | $11.19         | $11.19        | low    | 9      |
 | acetonemia.si   | available | $24.99         | $24.99        | low    | 10     |
-| acquiescence.si | available | $24.99         | $24.99        | low    | 12     |
 | acrocomia.si    | available | $24.99         | $24.99        | low    | 9      |
 | acrodont.si     | available | $11.19         | $11.19        | low    | 8      |
 | acrophony.si    | available | $24.99         | $24.99        | low    | 9      |
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 35,496 names in the live list today.
+- The files hold 1,000 rows of the 38,826 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
