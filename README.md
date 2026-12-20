@@ -1,14 +1,14 @@
-# 60,520 Available One-Word .si Domains
+# 64,077 Available One-Word .si Domains
 
-60,520 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 371 .si sales in the last 12 months, median $3,988.
+64,077 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 383 .si sales in the last 12 months, median $3,988.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 60,520 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (14,190 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (77,832 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
+**[See all 64,077 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (15,279 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (80,853 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
 
 **How many one-word .si domains are still available?**
 
-60,520 of the 74,614 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+64,077 of the 78,630 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .si domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $10.79, and renews at $21.99.
 
 **What do .si domains sell for?**
 
-371 .si sales in the last 12 months, median $3,988.
+383 .si sales in the last 12 months, median $3,988.
 
 ## Download
 
@@ -41,7 +41,6 @@ The first 20 names of the file in alphabetical order.
 | domain          | status    | purchase_price | renewal_price | demand | length |
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abdication.si   | resell    | —              | —             | low    | 10     |
-| abomasum.si     | available | $24.99         | $24.99        | low    | 8      |
 | abridgement.si  | available | $24.99         | $24.99        | low    | 11     |
 | abrogator.si    | available | $11.19         | $11.19        | low    | 9      |
 | abstractly.si   | resell    | —              | —             | low    | 10     |
@@ -53,13 +52,14 @@ The first 20 names of the file in alphabetical order.
 | acetonemia.si   | available | $24.99         | $24.99        | low    | 10     |
 | acrodont.si     | available | $11.19         | $11.19        | low    | 8      |
 | adequateness.si | available | $12.88         | $15.48        | low    | 12     |
+| adoptability.si | available | $24.99         | $24.99        | low    | 12     |
 | adsorber.si     | available | $24.99         | $24.99        | low    | 8      |
 | aesthesia.si    | available | $24.99         | $24.99        | low    | 9      |
 | aev.si          | resell    | —              | —             | low    | 3      |
 | agglutinate.si  | available | $24.99         | $24.99        | low    | 11     |
 | agglutinogen.si | available | $24.99         | $24.99        | low    | 12     |
 | aglomerate.si   | available | $24.99         | $24.99        | low    | 10     |
-| aguti.si        | available | $24.99         | $24.99        | low    | 5      |
+| agrammatism.si  | available | $24.99         | $24.99        | low    | 11     |
 
 ## What is in the data
 
