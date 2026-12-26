@@ -1,14 +1,14 @@
-# 81,766 Available One-Word .si Domains
+# 85,384 Available One-Word .si Domains
 
-81,766 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 383 .si sales in the last 12 months, median $3,988.
+85,384 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 390 .si sales in the last 12 months, median $3,988.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 81,766 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (21,114 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (95,680 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,155)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
+**[See all 85,384 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (21,955 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (98,720 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (30,691)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
 
 **How many one-word .si domains are still available?**
 
-81,766 of the 98,736 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+85,384 of the 102,975 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .si domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $10.79, and renews at $21.99.
 
 **What do .si domains sell for?**
 
-383 .si sales in the last 12 months, median $3,988.
+390 .si sales in the last 12 months, median $3,988.
 
 ## Download
 
@@ -42,12 +42,12 @@ The first 20 names of the file in alphabetical order.
 | --------------- | --------- | -------------- | ------------- | ------ | ------ |
 | abrogator.si    | available | $11.19         | $11.19        | low    | 9      |
 | abstractly.si   | resell    | —              | —             | low    | 10     |
-| abydocomist.si  | available | $24.99         | $24.99        | low    | 11     |
 | acanthurus.si   | available | $11.19         | $11.19        | low    | 10     |
 | acariosis.si    | available | $12.88         | $15.48        | low    | 9      |
 | acetaldol.si    | available | $11.19         | $11.19        | low    | 9      |
 | acetonemia.si   | available | $24.99         | $24.99        | low    | 10     |
 | acrodont.si     | available | $11.19         | $11.19        | low    | 8      |
+| acrylation.si   | available | $24.99         | $24.99        | low    | 10     |
 | adoptability.si | available | $24.99         | $24.99        | low    | 12     |
 | adsorber.si     | available | $24.99         | $24.99        | low    | 8      |
 | adulatress.si   | available | $24.99         | $24.99        | low    | 10     |
