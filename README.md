@@ -1,14 +1,14 @@
-# 93,718 Available One-Word .si Domains
+# 97,695 Available One-Word .si Domains
 
-93,718 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 391 .si sales in the last 12 months, median $3,988.
+97,695 one-word .si names are free to register today, from $10.79 the first year at GoDaddy. Renewal there $21.99, twice the first year. 392 .si sales in the last 12 months, median $3,988.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 93,718 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (24,638 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (106,074 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,891)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
+**[See all 97,695 names at unique.domains/tld/si](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_si_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/si-oneword-domains/raw/main/si.json) • [.com list (25,489 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (109,414 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,201)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/si-oneword-domains/stargazers)
 
 **How many one-word .si domains are still available?**
 
-93,718 of the 112,471 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+97,695 of the 117,186 .si names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .si domain cost?**
 
@@ -16,7 +16,7 @@ GoDaddy is the cheapest first year today at $10.79, and renews at $21.99.
 
 **What do .si domains sell for?**
 
-391 .si sales in the last 12 months, median $3,988.
+392 .si sales in the last 12 months, median $3,988.
 
 ## Download
 
